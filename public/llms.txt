@@ -1,0 +1,27 @@
+# Accesorios JS
+
+> Tienda de accesorios para moto en Cali, Colombia. Cascos, chaquetas, impermeables, maleteros, chalecos y accesorios. Envíos a toda Colombia y atención por WhatsApp.
+
+Accesorios JS es una tienda física y en línea ubicada en Cali (Cra 15 #8-100). Comercializa cascos certificados, chaquetas de protección, impermeables, maleteros, chalecos reflectivos y accesorios para motociclistas. Pedidos por WhatsApp (+57 322 593 7155) o pago en línea.
+
+## Páginas principales
+
+- [Inicio](https://www.accesoriosjs.com/): Categorías, destacados y novedades.
+- [Catálogo](https://www.accesoriosjs.com/catalogo): Catálogo completo con filtros por categoría, tipo, marca, talla y color.
+- [Contacto](https://www.accesoriosjs.com/contacto): WhatsApp, dirección, horario y redes sociales.
+
+## Landings locales (Cali)
+
+- [Cascos para moto en Cali](https://www.accesoriosjs.com/cascos-cali)
+- [Chaquetas para moto en Cali](https://www.accesoriosjs.com/chaquetas-cali)
+- [Impermeables para moto en Cali](https://www.accesoriosjs.com/impermeables-cali)
+- [Maleteros para moto en Cali](https://www.accesoriosjs.com/maleteros-cali)
+- [Accesorios para moto en Cali](https://www.accesoriosjs.com/accesorios-moto-cali)
+
+## Políticas
+
+- [Política de envíos](https://www.accesoriosjs.com/politica-de-envios)
+- [Cambios y devoluciones](https://www.accesoriosjs.com/cambios-y-devoluciones)
+- [Garantía](https://www.accesoriosjs.com/garantia)
+- [Términos y condiciones](https://www.accesoriosjs.com/terminos-y-condiciones)
+- [Política de privacidad](https://www.accesoriosjs.com/politica-de-privacidad)

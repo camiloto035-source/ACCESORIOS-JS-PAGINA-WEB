@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /carrito
+Disallow: /checkout
+Disallow: /api/
+
+# Optimizado para Google, Bing y bots de IA
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://accesoriosjs.com/sitemap.xml

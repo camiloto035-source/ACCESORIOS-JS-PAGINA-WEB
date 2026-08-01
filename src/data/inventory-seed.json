@@ -1,0 +1,4928 @@
+{
+  "version": 32,
+  "categories": [
+    {
+      "slug": "cascos",
+      "name": "Cascos",
+      "folder": "Cascos",
+      "icon": "🪖",
+      "description": "Protección certificada para tu cabeza"
+    },
+    {
+      "slug": "chaquetas",
+      "name": "Chaquetas",
+      "folder": "Chaquetas",
+      "icon": "🧥",
+      "description": "Protección y estilo sobre la moto"
+    },
+    {
+      "slug": "guantes",
+      "name": "Guantes",
+      "folder": "Guantes",
+      "icon": "🧤",
+      "description": "Agarre y protección en cada giro"
+    },
+    {
+      "slug": "impermeables",
+      "name": "Impermeables",
+      "folder": "Impermeables",
+      "icon": "🌧️",
+      "description": "Listo para cualquier clima"
+    },
+    {
+      "slug": "chalecos",
+      "name": "Chalecos",
+      "folder": "Chalecos",
+      "icon": "🦺",
+      "description": "Visibilidad y protección extra"
+    },
+    {
+      "slug": "maleteros",
+      "name": "Maleteros",
+      "folder": "Maleteros",
+      "icon": "🧳",
+      "description": "Almacenamiento para tu moto"
+    },
+    {
+      "slug": "accesorios",
+      "name": "Accesorios",
+      "folder": "Accesorios",
+      "icon": "⚙️",
+      "description": "Todo lo demás que necesitas"
+    }
+  ],
+  "products": [
+    {
+      "code": "CASCOS-ICH-501",
+      "category": "cascos",
+      "brand": "ICH",
+      "model": "501",
+      "type": "Cerrado",
+      "description": "ICH 501 Cerrado",
+      "basePrice": 150000,
+      "colors": [
+        "Negro Mate",
+        "Negro Brillo",
+        "Negro con Naranja",
+        "Negro con Blanco",
+        "Negro con Rojo",
+        "Negro con Azul",
+        "Azul",
+        "Negro con Fucsia",
+        "Blanco",
+        "Edición Stickers",
+        "Negro con Morado",
+        "Azul Claro"
+      ],
+      "sizes": [
+        "XL",
+        "S",
+        "L",
+        "M"
+      ],
+      "variants": [
+        {
+          "sku": "cas01",
+          "color": "Negro Mate",
+          "size": "XL",
+          "stock": 0,
+          "price": 150000,
+          "cost": 94000
+        },
+        {
+          "sku": "cas02",
+          "color": "Negro Brillo",
+          "size": "S",
+          "stock": 1,
+          "price": 150000,
+          "cost": 94000
+        },
+        {
+          "sku": "cas03",
+          "color": "Negro con Naranja",
+          "size": "XL",
+          "stock": 2,
+          "price": 150000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas04",
+          "color": "Negro con Naranja",
+          "size": "L",
+          "stock": 2,
+          "price": 150000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas05",
+          "color": "Negro con Blanco",
+          "size": "M",
+          "stock": 0,
+          "price": 150000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas06",
+          "color": "Negro con Blanco",
+          "size": "L",
+          "stock": 1,
+          "price": 150000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas07",
+          "color": "Negro con Blanco",
+          "size": "XL",
+          "stock": 0,
+          "price": 150000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas08",
+          "color": "Negro con Rojo",
+          "size": "L",
+          "stock": 1,
+          "price": 150000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas09",
+          "color": "Negro con Azul",
+          "size": "XL",
+          "stock": 2,
+          "price": 150000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas10",
+          "color": "Negro con Azul",
+          "size": "M",
+          "stock": 1,
+          "price": 150000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas11",
+          "color": "Azul",
+          "size": "XL",
+          "stock": 0,
+          "price": 150000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas12",
+          "color": "Negro con Fucsia",
+          "size": "M",
+          "stock": 1,
+          "price": 150000,
+          "cost": 99000
+        }
+      ],
+      "imagesByColor": {
+        "Negro Brillo": [
+          "/__l5e/assets-v1/2936b225-fb1e-472b-9669-2abe58a44518/cascos-ich-501_negro-brillo_derecha-v6.jpeg",
+          "/__l5e/assets-v1/53aa3818-a587-4713-8c65-5a8d92c22b0f/cascos-ich-501_negro-brillo_izquierda-v6.jpeg"
+        ],
+        "Negro con Azul": [
+          "/__l5e/assets-v1/b515e23a-a197-49ee-acae-06b5a74dbba5/cascos-ich-501_negro-con-azul_derecha-v6.jpeg",
+          "/__l5e/assets-v1/2a3f8f0e-727b-446c-8aa1-49c944ae27c9/cascos-ich-501_negro-con-azul_izquierda-v6.jpeg"
+        ],
+        "Negro con Blanco": [
+          "/__l5e/assets-v1/67aa2cda-3967-4c40-a493-5178b012d4b7/cascos-ich-501_negro-con-blanco_derecha-v6.jpeg",
+          "/__l5e/assets-v1/a26a3cd0-9b7b-4304-8017-f0f1821bb879/cascos-ich-501_negro-con-blanco_izquierda-v6.jpeg"
+        ],
+        "Negro con Fucsia": [
+          "/__l5e/assets-v1/5ef3abd4-a676-4ff3-a421-a5aa1c6675e9/cascos-ich-501_negro-con-fucsia_derecha-v6.jpeg",
+          "/__l5e/assets-v1/33b5f506-cec4-4b82-821d-46c9ecd316c2/cascos-ich-501_negro-con-fucsia_izquierda-v6.jpeg"
+        ],
+        "Negro con Naranja": [
+          "/__l5e/assets-v1/867c3317-6292-4a37-9622-206878a52cea/cascos-ich-501_negro-con-naranja_derecha-v6.jpeg",
+          "/__l5e/assets-v1/0a0810d4-6da2-47cb-a4d8-414c2446186f/cascos-ich-501_negro-con-naranja_izquierda-v6.jpeg"
+        ],
+        "Negro con Rojo": [
+          "/__l5e/assets-v1/61faa8aa-de04-44f4-b67f-95a249e202aa/cascos-ich-501_negro-con-rojo_derecha-v6.jpeg",
+          "/__l5e/assets-v1/d95794f1-9107-40e1-bb6c-551f8d5ce983/cascos-ich-501_negro-con-rojo_izquierda-v6.jpeg"
+        ],
+        "Blanco": [
+          "/__l5e/assets-v1/fd263565-27ff-4cdf-8588-b44d87585424/cascos-ich-501-blanco-v2.png"
+        ],
+        "Edición Stickers": [
+          "/__l5e/assets-v1/08d5eb53-0407-408e-8432-1d3d17453e49/cascos-ich-501-edicion-stickers-01.jpeg"
+        ],
+        "Negro con Morado": [
+          "/__l5e/assets-v1/37dd4f0d-6754-441f-9bb4-e8932c4abb5f/cascos-ich-501_negro-con-morado_derecha-v6.jpeg",
+          "/__l5e/assets-v1/40e2052f-6050-433f-b716-2d2046baa009/cascos-ich-501_negro-con-morado_izquierda-v6.jpeg"
+        ],
+        "Azul Claro": [
+          "/__l5e/assets-v1/98636b99-7d3b-4fba-9459-13754cefbf80/cascos-ich-501_azul-claro_derecha-v6.jpeg",
+          "/__l5e/assets-v1/7f3c3bdd-d446-4119-bcd7-95aa892fc364/cascos-ich-501_azul-claro_izquierda-v6.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-ICH-3110-KID",
+      "category": "cascos",
+      "brand": "ICH",
+      "model": "3110 KID",
+      "type": "Infantil",
+      "description": "ICH 3110 KID Abatible",
+      "basePrice": 150000,
+      "colors": [
+        "Negro Mate",
+        "Calcomanía"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "cas13",
+          "color": "Negro Mate",
+          "size": "Única",
+          "stock": 1,
+          "price": 150000,
+          "cost": 110000
+        },
+        {
+          "sku": "cas14",
+          "color": "Calcomanía",
+          "size": "Única",
+          "stock": 1,
+          "price": 150000,
+          "cost": 110000
+        }
+      ],
+      "imagesByColor": {
+        "Calcomanía": [
+          "/__l5e/assets-v1/dd86346a-e319-457d-bed5-20209e0f9411/cascos-ich-3110-kid_calcomana_derecha-abierta-v6.jpeg",
+          "/__l5e/assets-v1/0ba1e6d6-3bb5-4487-98ff-c750f865e49b/cascos-ich-3110-kid_calcomana_derecha-cerrado-v6.jpeg",
+          "/__l5e/assets-v1/f1d46101-33f8-4d97-9dc8-6f1a28aafe5a/cascos-ich-3110-kid_calcomana_izquierda-abierto-v6.jpeg",
+          "/__l5e/assets-v1/d8aa2a5d-b04d-4da7-a0f0-6f329c66fdd9/cascos-ich-3110-kid_calcomana_izquierda-cerrado-v6.jpeg"
+        ],
+        "Negro Mate": [
+          "/__l5e/assets-v1/00224809-e52a-4e54-b975-d89bd0463377/cascos-ich-3110-kid_negro-mate_derecha-abierto-v6.jpeg",
+          "/__l5e/assets-v1/15bf613c-f016-489c-9c1f-4e52b5f3c8d4/cascos-ich-3110-kid_negro-mate_derecha-cerrado-v6.jpeg",
+          "/__l5e/assets-v1/cc8d687b-f195-475c-a732-39fd69b778ed/cascos-ich-3110-kid_negro-mate_izquierda-abierto-v6.jpeg",
+          "/__l5e/assets-v1/afcc7147-1f43-463f-b9a0-9c5a4923a198/cascos-ich-3110-kid_negro-mate_izquierda-cerrado-v6.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-ICH-3110-BABY",
+      "category": "cascos",
+      "brand": "ICH",
+      "model": "3110 BABY",
+      "type": "Infantil",
+      "description": "ICH 3110 BABY Abatible infantil con distintas calcomanías.",
+      "basePrice": 150000,
+      "colors": [
+        "Calcomanía Azul",
+        "Calcomanía Negra Mate",
+        "Calcomanía Negro Brillante",
+        "Calcomanía Roja"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "cas-baby-01",
+          "color": "Calcomanía Azul",
+          "size": "Única",
+          "stock": 1,
+          "price": 150000,
+          "cost": 110000
+        },
+        {
+          "sku": "cas-baby-02",
+          "color": "Calcomanía Negra Mate",
+          "size": "Única",
+          "stock": 1,
+          "price": 150000,
+          "cost": 110000
+        },
+        {
+          "sku": "cas-baby-03",
+          "color": "Calcomanía Negro Brillante",
+          "size": "Única",
+          "stock": 1,
+          "price": 150000,
+          "cost": 110000
+        },
+        {
+          "sku": "cas-baby-04",
+          "color": "Calcomanía Roja",
+          "size": "Única",
+          "stock": 1,
+          "price": 150000,
+          "cost": 110000
+        }
+      ],
+      "imagesByColor": {
+        "Calcomanía Azul": [
+          "/__l5e/assets-v1/192b00ab-1633-412e-b795-2d02b44c39a0/3110-baby-calcomania-azul-izquierda.jpeg"
+        ],
+        "Calcomanía Negra Mate": [
+          "/__l5e/assets-v1/fbe0a72e-7325-4865-9fc0-a6abd8e24d7b/3110-baby-calcomania-negra-mate-izquierda.jpeg",
+          "/__l5e/assets-v1/d9c62fce-d7cb-4a91-920a-8b0ecd46a03c/3110-baby-calcomania-negra-mate-derecha.jpeg"
+        ],
+        "Calcomanía Negro Brillante": [
+          "/__l5e/assets-v1/adb13521-bdb9-43b5-808e-a346c2eaab00/3110-baby-calcomania-negro-brillante-izquierda.jpeg",
+          "/__l5e/assets-v1/4b9603cb-1b40-44bb-a76b-ca9ec930836e/3110-baby-calcomania-negro-brillante-derecha.jpeg"
+        ],
+        "Calcomanía Roja": [
+          "/__l5e/assets-v1/985bde5c-597b-4d8a-8b53-527b3074e3d8/3110-baby-calcomania-roja-izquierda.jpeg",
+          "/__l5e/assets-v1/ead6105c-0e8c-4a15-b2fb-64daa66e9546/3110-baby-calcomania-roja-derecha.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-ICH-3110",
+      "category": "cascos",
+      "brand": "ICH",
+      "model": "3110",
+      "type": "Abatible",
+      "description": "ICH 3110 Abatible",
+      "basePrice": 150000,
+      "colors": [
+        "Negro",
+        "Gris",
+        "Negro con Verde",
+        "Negro con Rosado",
+        "Negro con Morado",
+        "Negro con Azul",
+        "Negro con Celeste",
+        "Camaleón",
+        "Negro con Rojo",
+        "Negro Mate",
+        "Azul Oscuro"
+      ],
+      "sizes": [
+        "M",
+        "XL",
+        "L",
+        "S"
+      ],
+      "variants": [
+        {
+          "sku": "cas15",
+          "color": "Negro",
+          "size": "M",
+          "stock": 1,
+          "price": 150000,
+          "cost": 96000
+        },
+        {
+          "sku": "cas16",
+          "color": "Gris",
+          "size": "M",
+          "stock": 1,
+          "price": 150000,
+          "cost": 107000
+        },
+        {
+          "sku": "cas17",
+          "color": "Negro con Verde",
+          "size": "XL",
+          "stock": 1,
+          "price": 150000,
+          "cost": 107000
+        },
+        {
+          "sku": "cas18",
+          "color": "Negro con Verde",
+          "size": "L",
+          "stock": 1,
+          "price": 150000,
+          "cost": 107000
+        },
+        {
+          "sku": "cas19",
+          "color": "Negro con Rosado",
+          "size": "S",
+          "stock": 3,
+          "price": 150000,
+          "cost": 107000
+        },
+        {
+          "sku": "cas20",
+          "color": "Negro con Rosado",
+          "size": "M",
+          "stock": 3,
+          "price": 150000,
+          "cost": 107000
+        },
+        {
+          "sku": "cas21",
+          "color": "Negro con Morado",
+          "size": "M",
+          "stock": 2,
+          "price": 150000,
+          "cost": 107000
+        },
+        {
+          "sku": "cas22",
+          "color": "Negro con Azul",
+          "size": "XL",
+          "stock": 3,
+          "price": 150000,
+          "cost": 107000
+        },
+        {
+          "sku": "cas23",
+          "color": "Negro con Celeste",
+          "size": "M",
+          "stock": 1,
+          "price": 150000,
+          "cost": 107000
+        },
+        {
+          "sku": "cas24",
+          "color": "Camaleón",
+          "size": "XL",
+          "stock": 1,
+          "price": 150000,
+          "cost": 107000
+        },
+        {
+          "sku": "cas25",
+          "color": "Negro con Rojo",
+          "size": "L",
+          "stock": 0,
+          "price": 150000,
+          "cost": 107000
+        },
+        {
+          "sku": "cas26",
+          "color": "Negro Mate",
+          "size": "L",
+          "stock": 2,
+          "price": 150000,
+          "cost": 107000
+        },
+        {
+          "sku": "cas27",
+          "color": "Camaleón",
+          "size": "L",
+          "stock": 1,
+          "price": 150000,
+          "cost": 107000
+        }
+      ],
+      "imagesByColor": {
+        "Azul Oscuro": [
+          "/__l5e/assets-v1/5d510e3d-8d07-4c17-816b-61aa4e36d6ce/cascos-ich-3110_azul-oscuro_derecha-abierto-v6.jpeg",
+          "/__l5e/assets-v1/a89a5645-b556-4f93-8998-42b5eb4ed9c8/cascos-ich-3110_azul-oscuro_derecho-cerrado-v6.jpeg",
+          "/__l5e/assets-v1/e8c31007-f48d-45eb-97e0-d4118c5f643b/cascos-ich-3110_azul-oscuro_izquierda-abierto-v6.jpeg",
+          "/__l5e/assets-v1/9807290e-40a1-4dbd-993c-76c3360e2c58/cascos-ich-3110_azul-oscuro_izquierda-cerrado-v6.jpeg"
+        ],
+        "Gris": [
+          "/__l5e/assets-v1/363d82ff-eb24-45c7-8afb-793e5c7c1d0b/cascos-ich-3110_gris_derecha-abierta-v6.jpeg",
+          "/__l5e/assets-v1/b57893db-ad20-4371-bb4e-52c4ffad62a7/cascos-ich-3110_gris_derecha-cerrado-v6.jpeg",
+          "/__l5e/assets-v1/7e6a530b-5680-4e1d-9497-6a1fe73f0b22/cascos-ich-3110_gris_izquierda-abierto-v6.jpeg",
+          "/__l5e/assets-v1/ed2543d4-633a-47fa-a40d-d375f0cda3c5/cascos-ich-3110_gris_izquierda-cerrado-v6.jpeg"
+        ],
+        "Negro con Azul": [
+          "/__l5e/assets-v1/302140ed-f446-485b-8a6c-8aaf4f2bc63a/cascos-ich-3110_negro-con-azul_derecha-abierto-v6.jpeg",
+          "/__l5e/assets-v1/d4f4ae27-d0ab-435a-aec4-02ff380f509b/cascos-ich-3110_negro-con-azul_derecha-cerrado-v6.jpeg",
+          "/__l5e/assets-v1/c7a70fca-24d6-48d3-b6bd-a2b819e6d90c/cascos-ich-3110_negro-con-azul_izquierda-abierto-v6.jpeg",
+          "/__l5e/assets-v1/3d6145aa-7745-4677-803a-1f318087193c/cascos-ich-3110_negro-con-azul_izquierda-cerrado-v6.jpeg"
+        ],
+        "Negro con Morado": [
+          "/__l5e/assets-v1/bdb1d96d-c20d-4756-bc42-eb673a1cf504/cascos-ich-3110_negro-con-morado_derecha-abierto-v6.jpeg",
+          "/__l5e/assets-v1/e49e3a9c-269a-4bd5-b6b7-8153d1e0fe48/cascos-ich-3110_negro-con-morado_derecha-cerrado-v6.jpeg",
+          "/__l5e/assets-v1/e2dcae01-05e0-46c2-87ef-df077ecb2565/cascos-ich-3110_negro-con-morado_izquierdo-abierto-v6.jpeg",
+          "/__l5e/assets-v1/52da57f7-47d8-4d07-b88e-d140aeff5a4f/cascos-ich-3110_negro-con-morado_izquierdo-cerrado-v6.jpeg"
+        ],
+        "Negro con Rojo": [
+          "/__l5e/assets-v1/2d6270be-d4ec-46f9-ad4b-a71cac352965/cascos-ich-3110_negro-con-rojo_derecha-abierta-v6.jpeg",
+          "/__l5e/assets-v1/f746e8da-76ad-439f-9063-f1ece566b9b3/cascos-ich-3110_negro-con-rojo_derecha-cerrado-v6.jpeg",
+          "/__l5e/assets-v1/c81feeed-f7af-4136-a677-e8fcdf64185a/cascos-ich-3110_negro-con-rojo_izquierda-abierta-v6.jpeg",
+          "/__l5e/assets-v1/7fb2918c-83a1-4ef7-b38e-9390690d105b/cascos-ich-3110_negro-con-rojo_izquierda-abierto-v6.jpeg"
+        ],
+        "Negro con Rosado": [
+          "/__l5e/assets-v1/98a69931-fad1-4e51-a633-35f5217ccb65/cascos-ich-3110_negro-con-rosado_derecha-abierto-v6.jpeg",
+          "/__l5e/assets-v1/b920283c-c78e-4a79-a0fc-4a67c13bcc39/cascos-ich-3110_negro-con-rosado_derecha-cerrado-v6.jpeg",
+          "/__l5e/assets-v1/1d8d9fc5-d1ac-4dfc-8098-7ca55b975e45/cascos-ich-3110_negro-con-rosado_izquierda-abierto-v6.jpeg",
+          "/__l5e/assets-v1/78133cf0-4000-4f10-ae67-636825291105/cascos-ich-3110_negro-con-rosado_izquierda-cerrado-v6.jpeg"
+        ],
+        "Negro con Verde": [
+          "/__l5e/assets-v1/31a49435-8597-4324-802b-35a0b789984a/cascos-ich-3110_negro-con-verde_derecha-abierto-v6.jpeg",
+          "/__l5e/assets-v1/93aa2523-131a-4ee1-890c-bb9483f23ead/cascos-ich-3110_negro-con-verde_derecjha-cerrado-v6.jpeg",
+          "/__l5e/assets-v1/57e98f61-5e96-4340-bf1e-3b9eaaa8441b/cascos-ich-3110_negro-con-verde_izquierda-abierto-v6.jpeg",
+          "/__l5e/assets-v1/8c012bdf-3206-48a8-910f-17dc07e70375/cascos-ich-3110_negro-con-verde_izquierda-cerrado-v6.jpeg"
+        ],
+        "Negro Mate": [
+          "/__l5e/assets-v1/3e5b515e-01b0-4f2e-afd9-919b247da08b/cascos-ich-3110_negro-mate_derecha-abierta-v6.jpeg",
+          "/__l5e/assets-v1/2d7cd991-1b6e-430d-b5a9-e399b6063554/cascos-ich-3110_negro-mate_derecha-cerrada-v6.jpeg",
+          "/__l5e/assets-v1/23c4416b-c24a-4eb0-b624-92f0d3f19ef9/cascos-ich-3110_negro-mate_izquierda-abierto-v6.jpeg",
+          "/__l5e/assets-v1/3608b58e-8d97-44a6-911a-d881df50bb43/cascos-ich-3110_negro-mate_izquierda-cerrada-v6.jpeg"
+        ]
+      },
+      "calcasByColor": {
+        "Negro con Rosado": {
+          "Calca 1": [
+            "/__l5e/assets-v1/3a3c3cff-d2f1-402c-ba20-2a3278c3de32/3110-negro-rosado-calca1-1.jpeg",
+            "/__l5e/assets-v1/ae322a08-f49f-4830-ad5e-66b17dbcb627/3110-negro-rosado-calca1-2.jpeg",
+            "/__l5e/assets-v1/f278748d-ac25-42c0-ad7a-428c3f298a86/3110-negro-rosado-calca1-3.jpeg",
+            "/__l5e/assets-v1/54f219f5-1392-4871-8a58-818a16802c13/3110-negro-rosado-calca1-4.jpeg"
+          ],
+          "Calca 2": [
+            "/__l5e/assets-v1/3cb1a354-33ca-4314-aaf2-41f9e15cf117/3110-negro-rosado-calca2-1.jpeg",
+            "/__l5e/assets-v1/b9acb0f6-bc44-4f21-bd58-6fb4ae96de8e/3110-negro-rosado-calca2-2.jpeg",
+            "/__l5e/assets-v1/126db1fe-013f-4cb3-a707-7375d95d220c/3110-negro-rosado-calca2-3.jpeg",
+            "/__l5e/assets-v1/4919071d-a61d-4d91-9ec5-be9f66542c21/3110-negro-rosado-calca2-4.jpeg"
+          ],
+          "Calca 3": [
+            "/__l5e/assets-v1/e235347b-4473-4518-9419-0304147a652d/3110-negro-rosado-calca3-1.jpeg",
+            "/__l5e/assets-v1/c241bc44-1cae-4a1c-94fa-1ca9d86d2dd0/3110-negro-rosado-calca3-2.jpeg",
+            "/__l5e/assets-v1/2dfa2c2f-7326-48bc-b30e-cf7caebe9b2b/3110-negro-rosado-calca3-3.jpeg",
+            "/__l5e/assets-v1/3dd8a5cf-8025-4411-8a6d-80675e5243b2/3110-negro-rosado-calca3-4.jpeg"
+          ]
+        }
+      }
+    },
+    {
+      "code": "CASCOS-ICH-3120",
+      "category": "cascos",
+      "brand": "ICH",
+      "model": "3120",
+      "type": "Abatible",
+      "description": "ICH 3120 Abatible",
+      "basePrice": 210000,
+      "colors": [
+        "Verde"
+      ],
+      "sizes": [
+        "L"
+      ],
+      "variants": [
+        {
+          "sku": "cas29",
+          "color": "Verde",
+          "size": "L",
+          "stock": 1,
+          "price": 210000,
+          "cost": 140000
+        }
+      ],
+      "imagesByColor": {
+        "Verde": [
+          "/__l5e/assets-v1/755b0daf-2d67-4d77-8746-57f2812f4fcf/cascos-ich-3120_verde_derecha-abierta-v6.jpeg",
+          "/__l5e/assets-v1/1df39aa3-6dfa-424b-be69-8933eac7ab79/cascos-ich-3120_verde_derecha-cerrada-v6.jpeg",
+          "/__l5e/assets-v1/b9465cb3-3f65-4153-af51-c4bcd4d15d6f/cascos-ich-3120_verde_izquierda-abierto-v6.jpeg",
+          "/__l5e/assets-v1/542af8f9-1083-41de-a65e-defa9acdaf9f/cascos-ich-3120_verde_izquierda-cerrada-v6.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-ICH-102",
+      "category": "cascos",
+      "brand": "ICH",
+      "model": "102",
+      "type": "Abierto",
+      "description": "ICH 102 Abierto",
+      "basePrice": 150000,
+      "colors": [
+        "Negro Mate",
+        "Gris",
+        "Negro plano",
+        "Negro con Naranja",
+        "Negro con Azul",
+        "Negro con Blanco",
+        "Negro con Fucsia",
+        "Negro con Morado",
+        "Negro con Rojo"
+      ],
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "variants": [
+        {
+          "sku": "cas30",
+          "color": "Negro Mate",
+          "size": "M",
+          "stock": 2,
+          "price": 150000,
+          "cost": 97000
+        },
+        {
+          "sku": "cas31",
+          "color": "Gris",
+          "size": "M",
+          "stock": 1,
+          "price": 150000,
+          "cost": 97000
+        },
+        {
+          "sku": "cas32",
+          "color": "Negro plano",
+          "size": "L",
+          "stock": 2,
+          "price": 150000,
+          "cost": 97000
+        },
+        {
+          "sku": "cas33",
+          "color": "Negro con Naranja",
+          "size": "M",
+          "stock": 1,
+          "price": 150000,
+          "cost": 107000
+        },
+        { "sku": "cas111", "color": "Negro con Azul", "size": "M", "stock": 2, "price": 150000, "cost": 97000 },
+        { "sku": "cas112", "color": "Negro con Azul", "size": "L", "stock": 2, "price": 150000, "cost": 97000 },
+        { "sku": "cas113", "color": "Negro con Blanco", "size": "M", "stock": 2, "price": 150000, "cost": 97000 },
+        { "sku": "cas114", "color": "Negro con Blanco", "size": "L", "stock": 2, "price": 150000, "cost": 97000 },
+        { "sku": "cas115", "color": "Negro con Fucsia", "size": "M", "stock": 2, "price": 150000, "cost": 97000 },
+        { "sku": "cas116", "color": "Negro con Fucsia", "size": "L", "stock": 2, "price": 150000, "cost": 97000 },
+        { "sku": "cas117", "color": "Negro con Morado", "size": "M", "stock": 2, "price": 150000, "cost": 97000 },
+        { "sku": "cas118", "color": "Negro con Morado", "size": "L", "stock": 2, "price": 150000, "cost": 97000 },
+        { "sku": "cas119", "color": "Negro con Rojo", "size": "M", "stock": 2, "price": 150000, "cost": 97000 },
+        { "sku": "cas120", "color": "Negro con Rojo", "size": "L", "stock": 2, "price": 150000, "cost": 97000 }
+      ],
+      "imagesByColor": {
+        "Negro Mate": [
+          "/__l5e/assets-v1/08a6c1b6-63fd-4fdd-b939-ff0b6b0bca9e/cascos-ich-102_negro-mate_derecha-v6.jpeg",
+          "/__l5e/assets-v1/1d09d7dc-92d2-4119-9e37-deccfe195be4/cascos-ich-102_negro-mate_izquierdo-v6.jpeg"
+        ],
+        "Gris": [
+          "/__l5e/assets-v1/bde1ef04-9f0a-432a-bab0-a41a227d6bf9/cascos-ich-102_gris_derecha-v6.jpeg",
+          "/__l5e/assets-v1/76ab8e80-fe2f-4be4-92c8-c71252493b22/cascos-ich-102_gris_izquierdo-v6.jpeg"
+        ],
+        "Negro con Naranja": [
+          "/__l5e/assets-v1/7292c98d-7d34-4704-9597-9aa342ac7798/cascos-ich-102_negro-con-naranja_whatsapp-image-2026-07-01-at-1.33.19-pm-1-v6.jpeg",
+          "/__l5e/assets-v1/30240bf0-149d-4df6-9880-1cf17716fa7c/cascos-ich-102_negro-con-naranja_whatsapp-image-2026-07-01-at-1.33.19-pm-v6.jpeg"
+        ],
+        "Negro con Azul": [
+          "/__l5e/assets-v1/f6454071-7016-4f0d-92a5-8f2111f034a5/cascos-ich-102_negro-con-azul_1.jpeg",
+          "/__l5e/assets-v1/b0417ab8-1ec6-4e8f-9bcd-4e3b77703e30/cascos-ich-102_negro-con-azul_2.jpeg",
+          "/__l5e/assets-v1/a7b70581-aa60-4c69-a261-d5332e8f2add/cascos-ich-102_negro-con-azul_3.jpeg"
+        ],
+        "Negro con Blanco": [
+          "/__l5e/assets-v1/b748ad8c-0c57-419b-906a-2fdce9a14a1c/cascos-ich-102_negro-con-blanco_1.jpeg",
+          "/__l5e/assets-v1/5e946c59-9bd2-4e97-b0ed-b832ebc0f732/cascos-ich-102_negro-con-blanco_2.jpeg"
+        ],
+        "Negro con Fucsia": [
+          "/__l5e/assets-v1/362a99db-5b43-470d-8b93-9cc14f8c5a42/cascos-ich-102_negro-con-fucsia_1.jpeg",
+          "/__l5e/assets-v1/4ee76456-9c0e-4757-b0e8-ee4c01162053/cascos-ich-102_negro-con-fucsia_2.jpeg"
+        ],
+        "Negro con Morado": [
+          "/__l5e/assets-v1/505fdcff-ffd5-4c8c-80ba-9702bf5d14aa/cascos-ich-102_negro-con-morado_1.jpeg",
+          "/__l5e/assets-v1/a74bc90c-49bb-46b0-b804-5516fa1ecd89/cascos-ich-102_negro-con-morado_2.jpeg"
+        ],
+        "Negro con Rojo": [
+          "/__l5e/assets-v1/addca424-b6af-435a-87aa-561b969f8baa/cascos-ich-102_negro-con-rojo_1.jpeg",
+          "/__l5e/assets-v1/cd5a107f-ace9-423b-ab24-ead13ac9ead2/cascos-ich-102_negro-con-rojo_2.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-TECH-T10",
+      "category": "cascos",
+      "brand": "TECH",
+      "model": "T10",
+      "type": "Abierto",
+      "description": "TECH T10 Abierto",
+      "basePrice": 120000,
+      "colors": [
+        "Blanco",
+        "Gris",
+        "Beige",
+        "Morado",
+        "azul oscuro",
+        "azul claro",
+        "Negro Mate",
+        "Azul"
+      ],
+      "sizes": [
+        "XL",
+        "M",
+        "L"
+      ],
+      "variants": [
+        {
+          "sku": "cas34",
+          "color": "Blanco",
+          "size": "XL",
+          "stock": 0,
+          "price": 120000,
+          "cost": 79000
+        },
+        {
+          "sku": "cas35",
+          "color": "Gris",
+          "size": "M",
+          "stock": 1,
+          "price": 120000,
+          "cost": 79000
+        },
+        {
+          "sku": "cas36",
+          "color": "Beige",
+          "size": "XL",
+          "stock": 1,
+          "price": 120000,
+          "cost": 79000
+        },
+        {
+          "sku": "cas37",
+          "color": "Morado",
+          "size": "M",
+          "stock": 1,
+          "price": 120000,
+          "cost": 79000
+        },
+        {
+          "sku": "cas38",
+          "color": "azul oscuro",
+          "size": "L",
+          "stock": 1,
+          "price": 120000,
+          "cost": 79000
+        },
+        {
+          "sku": "cas39",
+          "color": "azul claro",
+          "size": "L",
+          "stock": 1,
+          "price": 120000,
+          "cost": 79000
+        },
+        {
+          "sku": "cas40",
+          "color": "Negro Mate",
+          "size": "L",
+          "stock": 1,
+          "price": 120000,
+          "cost": 73000
+        }
+      ],
+      "imagesByColor": {
+        "Blanco": [
+          "/__l5e/assets-v1/fcc1e2be-881e-4f78-80a3-9137395de5fa/cascos-tech-t10_blanco_derecho-v6.jpeg",
+          "/__l5e/assets-v1/5595eb7a-b64d-4f70-89c7-cce16e9b3d35/cascos-tech-t10_blanco_izquierda-v6.jpeg"
+        ],
+        "Gris": [
+          "/__l5e/assets-v1/b286ea37-2f33-4d5d-82d6-e87a1070370b/cascos-tech-t10_gris_derecha-v6.jpeg",
+          "/__l5e/assets-v1/bac20764-9565-40d0-8e6d-cba3b8628894/cascos-tech-t10_gris_izquierda-v6.jpeg"
+        ],
+        "Beige": [
+          "/__l5e/assets-v1/59186c2c-2bd8-4651-b1b3-d4eef1733abb/cascos-tech-t10_beige_derecha-v6.jpeg",
+          "/__l5e/assets-v1/b77abf19-34fd-4f46-be3f-6d0a96cde268/cascos-tech-t10_beige_izquierda-v6.jpeg"
+        ],
+        "Negro Mate": [
+          "/__l5e/assets-v1/42acf85d-8245-40c1-a672-64cfaf039f61/cascos-tech-t10_negro-mate_drecha-v6.jpeg",
+          "/__l5e/assets-v1/7bf6fabc-ae75-4cd8-894f-1f6690fe4e18/cascos-tech-t10_negro-mate_izquierda-v6.jpeg"
+        ],
+        "Morado": [
+          "/__l5e/assets-v1/ae423568-2c78-4fd6-bab7-c9316f066957/cascos-tech-t10_morado_derecha-v6.jpeg",
+          "/__l5e/assets-v1/0ed8e82b-1010-4b25-95e0-babbda75a645/cascos-tech-t10_morado_izquierda-v6.jpeg"
+        ],
+        "Azul": [
+          "/__l5e/assets-v1/38979027-5f64-4c0c-bb12-123d5d33d1a0/cascos-tech-t10_azul_derechaa-v6.jpeg",
+          "/__l5e/assets-v1/221277d9-74bf-4180-995d-2c6b18320683/cascos-tech-t10_azul_izquierda-v6.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-XSEGURO-710",
+      "category": "cascos",
+      "brand": "XSEGURO",
+      "model": "710",
+      "type": "Abierto",
+      "description": "XSEGURO 710 Abierto",
+      "basePrice": 120000,
+      "colors": [
+        "Gris",
+        "Negro"
+      ],
+      "sizes": [
+        "M",
+        "XL"
+      ],
+      "variants": [
+        {
+          "sku": "cas41",
+          "color": "Gris",
+          "size": "M",
+          "stock": 2,
+          "price": 120000,
+          "cost": 69000
+        },
+        {
+          "sku": "cas42",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 0,
+          "price": 120000,
+          "cost": 69000
+        }
+      ],
+      "imagesByColor": {
+        "Gris": [
+          "/__l5e/assets-v1/249a5cd6-0e6b-473c-86a5-c037d7c3ec64/cascos-xseguro-710_gris_whatsapp-image-2026-07-01-at-3.33.54-pm-v6.jpeg",
+          "/__l5e/assets-v1/894f46ad-ddcb-4b05-b3ff-41895fda74ab/cascos-xseguro-710_gris_whatsapp-image-2026-07-01-at-3.33.54-pm-1-v6.jpeg"
+        ],
+        "Negro": [
+          "/__l5e/assets-v1/ed423921-505e-4d52-bf75-acd17fe5b9a6/cascos-xseguro-710_negro_derecha-v6.jpeg",
+          "/__l5e/assets-v1/48bfde9b-091f-4dbf-a0a1-b5bd09e47633/cascos-xseguro-710_negro_izquierda-v6.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-XSEGURO-921",
+      "category": "cascos",
+      "brand": "XSEGURO",
+      "model": "921",
+      "type": "Cerrado",
+      "description": "XSEGURO 921 Cerrado",
+      "basePrice": 170000,
+      "colors": [
+        "Negro",
+        "Negro con Rosado",
+        "Negro con Morado",
+        "Gris",
+        "Negro con Azul",
+        "Negro con Rojo",
+        "Blanco con Morado",
+        "Blanco con Rosado",
+        "Negro Brillo",
+        "Negro con Blanco",
+        "Negro Mate"
+      ],
+      "sizes": [
+        "M",
+        "XL",
+        "L",
+        "S"
+      ],
+      "variants": [
+        {
+          "sku": "cas43",
+          "color": "Negro",
+          "size": "M",
+          "stock": 2,
+          "price": 170000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas44",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 0,
+          "price": 170000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas45",
+          "color": "Negro con Rosado",
+          "size": "L",
+          "stock": 4,
+          "price": 170000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas46",
+          "color": "Negro con Rosado",
+          "size": "S",
+          "stock": 2,
+          "price": 170000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas47",
+          "color": "Negro con Morado",
+          "size": "M",
+          "stock": 3,
+          "price": 170000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas48",
+          "color": "Negro con Morado",
+          "size": "S",
+          "stock": 3,
+          "price": 170000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas49",
+          "color": "Gris",
+          "size": "XL",
+          "stock": 2,
+          "price": 170000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas50",
+          "color": "Gris",
+          "size": "L",
+          "stock": 1,
+          "price": 170000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas51",
+          "color": "Negro con Azul",
+          "size": "L",
+          "stock": 1,
+          "price": 170000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas52",
+          "color": "Negro con Azul",
+          "size": "M",
+          "stock": 1,
+          "price": 170000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas53",
+          "color": "Negro con Rojo",
+          "size": "XL",
+          "stock": 2,
+          "price": 170000,
+          "cost": 99000
+        },
+        {
+          "sku": "cas54",
+          "color": "Negro con Rojo",
+          "size": "L",
+          "stock": 1,
+          "price": 170000,
+          "cost": 99000
+        }
+      ],
+      "imagesByColor": {
+        "Blanco con Morado": [],
+        "Blanco con Rosado": [
+          "/__l5e/assets-v1/59e04052-f8f5-4172-984c-297074a8da2f/cascos-xseguro-921_blanco-con-rosado_derecha-v6.jpeg",
+          "/__l5e/assets-v1/02d30ca0-e59e-4e82-a256-40e59b6e3d42/cascos-xseguro-921_blanco-con-rosado_izquierda-v6.jpeg"
+        ],
+        "Negro Brillo": [
+          "/__l5e/assets-v1/3388a435-36b4-4fb4-8bdf-f7312bde6821/cascos-xseguro-921_negro-brillo_derecha-v6.jpeg",
+          "/__l5e/assets-v1/9c116ae3-b1ee-4620-a0cc-a66de39b1a32/cascos-xseguro-921_negro-brillo_izquierda-v6.jpeg"
+        ],
+        "Negro con Azul": [
+          "/__l5e/assets-v1/27cf5ce4-6c9b-47c5-b760-c8a7d53d89e2/cascos-xseguro-921_negro-con-azul_derecha-v6.jpeg",
+          "/__l5e/assets-v1/25082a57-ec6a-470e-ab66-04a705d94e78/cascos-xseguro-921_negro-con-azul_izquierda-v6.jpeg"
+        ],
+        "Negro con Blanco": [
+          "/__l5e/assets-v1/1383743c-4531-44a4-96cd-589218e524db/cascos-xseguro-921_negro-con-blanco_derecha-v6.jpeg",
+          "/__l5e/assets-v1/68847864-ef43-4853-8449-f66c8456484f/cascos-xseguro-921_negro-con-blanco_izquierda-v6.jpeg"
+        ],
+        "Negro con Morado": [
+          "/__l5e/assets-v1/a0ad2aee-c8a1-4d89-92ae-356f5eb31b03/cascos-xseguro-921_negro-con-morado_derecha-v6.jpeg",
+          "/__l5e/assets-v1/55c0adb1-0023-4b5c-9efd-2a26668c318b/cascos-xseguro-921_negro-con-morado_izquierda-v6.jpeg"
+        ],
+        "Negro con Rojo": [
+          "/__l5e/assets-v1/06c73e11-b8d5-4c68-b37f-024207964798/cascos-xseguro-921_negro-con-rojo_derecha-v6.jpeg",
+          "/__l5e/assets-v1/8135380d-8f93-4f6c-8369-ce6b3b739e6c/cascos-xseguro-921_negro-con-rojo_izquierda-v6.jpeg"
+        ],
+        "Negro Mate": [
+          "/__l5e/assets-v1/66216573-b7df-4cf5-a6af-95cab51842cb/cascos-xseguro-921_negro-mate_derecha-v6.jpeg",
+          "/__l5e/assets-v1/6cad4fe1-cdb0-4629-9b3e-c27acd334ec5/cascos-xseguro-921_negro-mate_izquierda-v6.jpeg"
+        ],
+        "Gris": []
+      }
+    },
+    {
+      "code": "CASCOS-XSEGURO-926",
+      "category": "cascos",
+      "brand": "XSEGURO",
+      "model": "926",
+      "type": "Abatible",
+      "description": "XSEGURO 926 Abatible",
+      "basePrice": 170000,
+      "colors": [
+        "Negro con Rojo",
+        "Negro con Azul",
+        "Gris",
+        "Negro con Gris",
+        "Negro con Rosado",
+        "Negro",
+        "Blanco con Rosado",
+        "Negro Brillo"
+      ],
+      "sizes": [
+        "XL",
+        "L",
+        "M",
+        "S"
+      ],
+      "variants": [
+        {
+          "sku": "cas55",
+          "color": "Negro con Rojo",
+          "size": "XL",
+          "stock": 1,
+          "price": 170000,
+          "cost": 115000
+        },
+        {
+          "sku": "cas56",
+          "color": "Negro con Rojo",
+          "size": "L",
+          "stock": 1,
+          "price": 170000,
+          "cost": 115000
+        },
+        {
+          "sku": "cas57",
+          "color": "Negro con Azul",
+          "size": "XL",
+          "stock": 0,
+          "price": 170000,
+          "cost": 115000
+        },
+        {
+          "sku": "cas58",
+          "color": "Negro con Azul",
+          "size": "L",
+          "stock": 1,
+          "price": 170000,
+          "cost": 115000
+        },
+        {
+          "sku": "cas59",
+          "color": "Gris",
+          "size": "M",
+          "stock": 0,
+          "price": 170000,
+          "cost": 115000
+        },
+        {
+          "sku": "cas60",
+          "color": "Negro con Gris",
+          "size": "XL",
+          "stock": 0,
+          "price": 170000,
+          "cost": 115000
+        },
+        {
+          "sku": "cas61",
+          "color": "Negro con Rosado",
+          "size": "M",
+          "stock": 2,
+          "price": 170000,
+          "cost": 115000
+        },
+        {
+          "sku": "cas62",
+          "color": "Negro con Rosado",
+          "size": "S",
+          "stock": 3,
+          "price": 170000,
+          "cost": 115000
+        },
+        {
+          "sku": "cas63",
+          "color": "Negro",
+          "size": "M",
+          "stock": 1,
+          "price": 170000,
+          "cost": 115000
+        }
+      ],
+      "imagesByColor": {
+        "Blanco con Rosado": [
+          "/__l5e/assets-v1/c828117f-dcc3-4257-aec7-9b89b73229c8/cascos-xseguro-926_blanco-con-rosado_derecha_abierto-v7.jpeg",
+          "/__l5e/assets-v1/8059dd8f-1258-440a-806b-145488f7c9bc/cascos-xseguro-926_blanco-con-rosado_izquierda_abierto-v7.jpeg"
+        ],
+        "Gris": [
+          "/__l5e/assets-v1/7f976bbd-3c82-4674-90ab-431a6ed1aeb4/cascos-xseguro-926_gris_derecha_cerrado-v7.jpeg",
+          "/__l5e/assets-v1/28946c66-d946-40b1-9fcb-4fe12c601db6/cascos-xseguro-926_gris_derecho_abierto-v7.jpeg",
+          "/__l5e/assets-v1/147a2398-f1b0-42a4-988e-d93cf16c6d89/cascos-xseguro-926_gris_izquierda_abierto-v7.jpeg",
+          "/__l5e/assets-v1/26e19492-ae49-4a1c-9adb-8459e48d2d7c/cascos-xseguro-926_gris_izquierda_cerrado-v7.jpeg"
+        ],
+        "Negro Brillo": [
+          "/__l5e/assets-v1/36daa888-60c3-4590-b409-87095de2ce6c/cascos-xseguro-926_negro-brillo_derecha_abierto-v7.jpeg",
+          "/__l5e/assets-v1/f80774f8-089b-4b25-85bb-37e51e7f2bcf/cascos-xseguro-926_negro-brillo_derecha_cerrado-v7.jpeg",
+          "/__l5e/assets-v1/7c9676db-c5c5-469e-9a5d-f5b972f34223/cascos-xseguro-926_negro-brillo_izquierda_cerrado-v7.jpeg",
+          "/__l5e/assets-v1/505cac3b-35de-4192-a9ab-db6165ab0a4d/cascos-xseguro-926_negro-brillo_izquierdo_abierto-v7.jpeg"
+        ],
+        "Negro con Azul": [
+          "/__l5e/assets-v1/a8503127-89e4-401a-99ec-224dd038ae35/cascos-xseguro-926_negro-con-azul_derecha_abierto-v7.jpeg",
+          "/__l5e/assets-v1/7ed3a38a-fdfa-4936-8f06-fac7926447c6/cascos-xseguro-926_negro-con-azul_derecha_cerrado-v7.jpeg",
+          "/__l5e/assets-v1/1f303cbb-d36a-474a-9951-fbc2cd74f7f9/cascos-xseguro-926_negro-con-azul_izquierda_abierto-v7.jpeg",
+          "/__l5e/assets-v1/19ad9b92-c2a3-42a9-8b05-15c43698f430/cascos-xseguro-926_negro-con-azul_izquierda_cerrado-v7.jpeg"
+        ],
+        "Negro con Rojo": [
+          "/__l5e/assets-v1/ff8801fc-5a20-4391-8cd8-783fb78914df/cascos-xseguro-926_negro-con-rojo_derecha_abierto-v7.jpeg",
+          "/__l5e/assets-v1/823d1102-f57c-40b0-96db-11fef986f51d/cascos-xseguro-926_negro-con-rojo_derecha_cerrado-v7.jpeg",
+          "/__l5e/assets-v1/7cbf1a7a-a4e4-47d4-82f8-378b5076ccb3/cascos-xseguro-926_negro-con-rojo_izquierda_abierto-v7.jpeg",
+          "/__l5e/assets-v1/2e268142-75b7-409b-8df9-9519f0ae0d60/cascos-xseguro-926_negro-con-rojo_izquierdo_abierto-v7.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-XSEGURO-920",
+      "category": "cascos",
+      "brand": "XSEGURO",
+      "model": "920",
+      "type": "Abatible",
+      "description": "XSEGURO 920 Abatible",
+      "basePrice": 210000,
+      "colors": [
+        "Negro con Rosado"
+      ],
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "variants": [
+        {
+          "sku": "cas64",
+          "color": "Negro con Rosado",
+          "size": "S",
+          "stock": 1,
+          "price": 210000,
+          "cost": 130000
+        },
+        {
+          "sku": "cas65",
+          "color": "Negro con Rosado",
+          "size": "M",
+          "stock": 1,
+          "price": 210000,
+          "cost": 130000
+        }
+      ],
+      "imagesByColor": {
+        "Negro con Rosado": [
+          "/__l5e/assets-v1/b36411a4-414b-4a17-8ff9-1b4a836f0385/cascos-xseguro-920_negro-con-rosado_derecha-v7.jpeg",
+          "/__l5e/assets-v1/ed7dd998-3761-4517-8ab4-18d5bd1d8bd4/cascos-xseguro-920_negro-con-rosado_izquierda-v7.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-XONE-3000",
+      "category": "cascos",
+      "brand": "XONE",
+      "model": "3000",
+      "type": "Abatible",
+      "description": "XONE 3000 Abatible",
+      "basePrice": 230000,
+      "colors": [
+        "Negro con Morado",
+        "Blanco con Azul",
+        "Negro con Azul"
+      ],
+      "sizes": [
+        "S",
+        "XL",
+        "L"
+      ],
+      "variants": [
+        {
+          "sku": "cas66",
+          "color": "Negro con Morado",
+          "size": "S",
+          "stock": 0,
+          "price": 230000,
+          "cost": 130000
+        },
+        {
+          "sku": "cas67",
+          "color": "Blanco con Azul",
+          "size": "XL",
+          "stock": 1,
+          "price": 230000,
+          "cost": 130000
+        },
+        {
+          "sku": "cas68",
+          "color": "Negro con Azul",
+          "size": "L",
+          "stock": 1,
+          "price": 230000,
+          "cost": 130000
+        }
+      ],
+      "imagesByColor": {
+        "Blanco con Azul": [
+          "/__l5e/assets-v1/642201fc-0586-49c2-a50b-9f470832d0b8/cascos-xone-3000_blanco-con-azul_derecha_abierto-v7.jpeg",
+          "/__l5e/assets-v1/ba64ec9d-2304-445a-b1e4-088853acc355/cascos-xone-3000_blanco-con-azul_derecha_cerrado-v7.jpeg",
+          "/__l5e/assets-v1/8c026877-d763-4b3f-94d4-f4f664708b19/cascos-xone-3000_blanco-con-azul_izquierda_abierto-v7.jpeg",
+          "/__l5e/assets-v1/f0dd10ad-f4aa-4bbb-a7c8-2792405dd1d2/cascos-xone-3000_blanco-con-azul_izquierda_cerrado-v7.jpeg"
+        ],
+        "Negro con Morado": [
+          "/__l5e/assets-v1/5c55eaff-2023-4be7-bbfd-542bbc72cd4f/cascos-xone-3000_negro-con-morado_derecha_abierto-v7.jpeg",
+          "/__l5e/assets-v1/2dddbaa9-1fc8-4889-926c-cf7cb85796a9/cascos-xone-3000_negro-con-morado_derecha_cerrado-v7.jpeg",
+          "/__l5e/assets-v1/f263ce86-ed20-4b0c-bb43-f77616a120e1/cascos-xone-3000_negro-con-morado_izquierda_abierto-v7.jpeg",
+          "/__l5e/assets-v1/290b9489-2b02-434a-af35-d167df2dc426/cascos-xone-3000_negro-con-morado_izquierda_cerrado-v7.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-XONE-500",
+      "category": "cascos",
+      "brand": "XONE",
+      "model": "500",
+      "type": "Cerrado",
+      "description": "XONE 500 Cerrado",
+      "basePrice": 210000,
+      "colors": [
+        "Negro con Azul",
+        "Gris con Azul",
+        "Negro con Gris",
+        "Negro con Morado",
+        "Negro con Rosado",
+        "Gris",
+        "Negro con Rojo",
+        "Negro con Verde",
+        "Negro Brillo",
+        "Negro Mate"
+      ],
+      "sizes": [
+        "M",
+        "XL",
+        "L",
+        "S"
+      ],
+      "variants": [
+        {
+          "sku": "cas69",
+          "color": "Negro con Azul",
+          "size": "M",
+          "stock": 1,
+          "price": 210000,
+          "cost": 115000
+        },
+        {
+          "sku": "cas70",
+          "color": "Gris con Azul",
+          "size": "XL",
+          "stock": 1,
+          "price": 210000,
+          "cost": 115000
+        },
+        {
+          "sku": "cas71",
+          "color": "Negro con Gris",
+          "size": "L",
+          "stock": 2,
+          "price": 210000,
+          "cost": 115000
+        },
+        {
+          "sku": "cas72",
+          "color": "Negro con Gris",
+          "size": "M",
+          "stock": 1,
+          "price": 210000,
+          "cost": 115000
+        },
+        {
+          "sku": "cas73",
+          "color": "Negro con Morado",
+          "size": "M",
+          "stock": 1,
+          "price": 210000,
+          "cost": 115000
+        },
+        {
+          "sku": "cas74",
+          "color": "Negro con Morado",
+          "size": "S",
+          "stock": 1,
+          "price": 210000,
+          "cost": 115000
+        },
+        {
+          "sku": "cas75",
+          "color": "Negro con Rosado",
+          "size": "XL",
+          "stock": 1,
+          "price": 210000,
+          "cost": 115000
+        },
+        {
+          "sku": "cas76",
+          "color": "Gris",
+          "size": "XL",
+          "stock": 1,
+          "price": 210000,
+          "cost": 115000
+        },
+        {
+          "sku": "cas77",
+          "color": "Negro con Rojo",
+          "size": "L",
+          "stock": 1,
+          "price": 210000,
+          "cost": 115000
+        },
+        {
+          "sku": "cas78",
+          "color": "Negro con Rojo",
+          "size": "XL",
+          "stock": 1,
+          "price": 210000,
+          "cost": 115000
+        },
+        {
+          "sku": "cas79",
+          "color": "Negro con Verde",
+          "size": "L",
+          "stock": 0,
+          "price": 210000,
+          "cost": 115000
+        }
+      ],
+      "imagesByColor": {
+        "Gris": [
+          "/__l5e/assets-v1/080a44c3-c130-415f-ab6f-a54b99e79ea3/cascos-xone-500_gris_derecha-v7.jpeg",
+          "/__l5e/assets-v1/2533c22c-b583-4a69-9c64-2c1fc8b36611/cascos-xone-500_gris_izquierda-v7.jpeg"
+        ],
+        "Negro Brillo": [
+          "/__l5e/assets-v1/5e92211d-0ba9-4f99-b67e-2e37d26b5472/cascos-xone-500_negro-brillo_derecha-v7.jpeg",
+          "/__l5e/assets-v1/3ccd9e06-a08f-4e52-b286-e7584cbea57c/cascos-xone-500_negro-brillo_izquierda-v7.jpeg"
+        ],
+        "Negro con Rojo": [
+          "/__l5e/assets-v1/b3398eec-4014-4b24-a7e9-5589157c0da1/cascos-xone-500_negro-con-rojo_derecha-v7.jpeg",
+          "/__l5e/assets-v1/a432404e-4088-466e-bc85-834bc3d3cf8a/cascos-xone-500_negro-con-rojo_izquierdo-v7.jpeg"
+        ],
+        "Negro con Rosado": [
+          "/__l5e/assets-v1/329efc94-af63-46eb-8949-f97eed1b1ea7/cascos-xone-500_negro-con-rosado_derecha-v7.jpeg",
+          "/__l5e/assets-v1/916519b7-ed69-404c-9641-1d14b7501475/cascos-xone-500_negro-con-rosado_izquierda-v7.jpeg"
+        ],
+        "Negro Mate": [
+          "/__l5e/assets-v1/2df72f7c-acbb-464d-8edd-c6a031ddf61e/cascos-xone-500_negro-mate_derecha-v7.jpeg",
+          "/__l5e/assets-v1/b40d57d7-ff26-4b01-828e-c4a84ba3278d/cascos-xone-500_negro-mate_izquierda-v7.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-HRO-3480",
+      "category": "cascos",
+      "brand": "HRO",
+      "model": "3480",
+      "type": "Abatible",
+      "description": "HRO 3480 Abatible",
+      "basePrice": 290000,
+      "colors": [
+        "Negro con Gris",
+        "Azul con Gris"
+      ],
+      "sizes": [
+        "L"
+      ],
+      "variants": [
+        {
+          "sku": "cas80",
+          "color": "Negro con Gris",
+          "size": "L",
+          "stock": 0,
+          "price": 290000,
+          "cost": 190000
+        },
+        {
+          "sku": "cas81",
+          "color": "Azul con Gris",
+          "size": "L",
+          "stock": 1,
+          "price": 290000,
+          "cost": 190000
+        }
+      ],
+      "imagesByColor": {
+        "Azul con Gris": [
+          "/__l5e/assets-v1/bde769f8-bd62-41b1-88b5-07d6fdc53b74/cascos-hro-3480_azul-con-gris_derecha-abierto-v7.jpeg",
+          "/__l5e/assets-v1/ba87f78b-59d2-4524-a4a8-18f2527b08c6/cascos-hro-3480_azul-con-gris_derecha_cerrado-v7.jpeg",
+          "/__l5e/assets-v1/457e5a28-c26e-4071-81f7-e619165f211a/cascos-hro-3480_azul-con-gris_izquierda_abierto-v7.jpeg",
+          "/__l5e/assets-v1/40b50e6c-2895-4817-945d-fd2d92af113f/cascos-hro-3480_azul-con-gris_izquierda_cerrado-v7.jpeg"
+        ],
+        "Negro con Gris": [
+          "/__l5e/assets-v1/79d7c89e-9810-4d88-afb4-d22b24ab0c73/cascos-hro-3480_negro-con-gris_derecha-v7.jpeg",
+          "/__l5e/assets-v1/6d16baca-bb83-46b5-b62f-3f52d39b116c/cascos-hro-3480_negro-con-gris_izquierda-v7.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-HRO-3440",
+      "category": "cascos",
+      "brand": "HRO",
+      "model": "3440",
+      "type": "Abatible",
+      "description": "HRO 3440 Abatible",
+      "basePrice": 340000,
+      "colors": [
+        "Negro con Rojo",
+        "Gris con Azul",
+        "Gris con Amarillo",
+        "Calcomanía"
+      ],
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "variants": [
+        {
+          "sku": "cas82",
+          "color": "Negro con Rojo",
+          "size": "M",
+          "stock": 1,
+          "price": 340000,
+          "cost": 215000
+        },
+        {
+          "sku": "cas83",
+          "color": "Gris con Azul",
+          "size": "L",
+          "stock": 1,
+          "price": 340000,
+          "cost": 215000
+        },
+        {
+          "sku": "cas84",
+          "color": "Gris con Amarillo",
+          "size": "L",
+          "stock": 1,
+          "price": 340000,
+          "cost": 215000
+        }
+      ],
+      "imagesByColor": {
+        "Calcomanía": [
+          "/__l5e/assets-v1/d7ac000d-3bfb-4b78-bf32-82274414d6b8/cascos-hro-3440_calcomanía_derecha_abierto-v7.jpeg",
+          "/__l5e/assets-v1/9d41e0df-3515-4c2f-acbf-99a0c75e3d95/cascos-hro-3440_calcomanía_derecha_cerrado-v7.jpeg",
+          "/__l5e/assets-v1/5873c08a-c100-43eb-96db-37c12446ccf1/cascos-hro-3440_calcomanía_izquierda_abierto-v7.jpeg",
+          "/__l5e/assets-v1/eb39afcf-e8c5-43e1-a83d-301e6d6befde/cascos-hro-3440_calcomanía_izquierda_cerrado-v7.jpeg"
+        ],
+        "Gris con Azul": [
+          "/__l5e/assets-v1/c8282b4f-0e17-4c0f-b77e-9550e49fd492/cascos-hro-3440_gris-con-azul_derecha_abierto-v7.jpeg",
+          "/__l5e/assets-v1/75959a19-bee2-4584-b5c3-602b82d7f0f8/cascos-hro-3440_gris-con-azul_derecha_cerrado-v7.jpeg",
+          "/__l5e/assets-v1/984617d6-65e2-4a80-9807-eccdaa85b80a/cascos-hro-3440_gris-con-azul_izquierda_abierto-v7.jpeg",
+          "/__l5e/assets-v1/8cd63c99-8fd8-4e89-a52d-3365eef8776f/cascos-hro-3440_gris-con-azul_izquierda_cerrado-v7.jpeg"
+        ],
+        "Negro con Rojo": [
+          "/__l5e/assets-v1/b15cbc34-76c4-4e94-b53d-08167f97419f/cascos-hro-3440_negro-con-rojo_derecha_cerrado-v7.jpeg",
+          "/__l5e/assets-v1/7db3f38c-bcc4-41c6-9a2a-9742b260011f/cascos-hro-3440_negro-con-rojo_derecho_abierto-v7.jpeg",
+          "/__l5e/assets-v1/efa5025d-b079-4b2e-badb-432df376086d/cascos-hro-3440_negro-con-rojo_izquierda_cerrado-v7.jpeg",
+          "/__l5e/assets-v1/164c2225-9ef4-4bec-8ee8-557f9d738961/cascos-hro-3440_negro-con-rojo_izquierdo_abierto-v7.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-HRO-CROSS-C03",
+      "category": "cascos",
+      "brand": "HRO CROSS",
+      "model": "C03",
+      "type": "Cross",
+      "description": "HRO CROSS C03 Cross",
+      "basePrice": 280000,
+      "colors": [
+        "Naranja",
+        "Gris",
+        "Negro con Rosado",
+        "Negro Mate"
+      ],
+      "sizes": [
+        "L",
+        "XL",
+        "S"
+      ],
+      "variants": [
+        {
+          "sku": "cas85",
+          "color": "Naranja",
+          "size": "L",
+          "stock": 1,
+          "price": 280000,
+          "cost": 220000
+        },
+        {
+          "sku": "cas86",
+          "color": "Gris",
+          "size": "XL",
+          "stock": 1,
+          "price": 280000,
+          "cost": 220000
+        },
+        {
+          "sku": "cas87",
+          "color": "Negro con Rosado",
+          "size": "S",
+          "stock": 1,
+          "price": 280000,
+          "cost": 220000
+        }
+      ],
+      "imagesByColor": {
+        "Gris": [
+          "/__l5e/assets-v1/e7b39424-88ce-4a11-b91c-8c710edd67ae/cascos-hro-cross-c03_gris_derecha-v7.jpeg",
+          "/__l5e/assets-v1/964f360f-4e6f-44dc-82ba-f1fd90258aa1/cascos-hro-cross-c03_gris_izquierda-v7.jpeg"
+        ],
+        "Naranja": [
+          "/__l5e/assets-v1/4d7d53df-ea97-4632-9b1e-d42243f7fb9c/cascos-hro-cross-c03_naranja_derecha-v7.jpeg",
+          "/__l5e/assets-v1/37c6a74d-90b7-4c65-8bcb-dde421361846/cascos-hro-cross-c03_naranja_izquierda-v7.jpeg"
+        ],
+        "Negro Mate": [
+          "/__l5e/assets-v1/0377b31b-87ca-4418-8e67-f48acb9f9b33/cascos-hro-cross-c03_negro-mate_derecha-v7.jpeg",
+          "/__l5e/assets-v1/79a7e903-2edd-4fdc-aabe-ee2be639aad7/cascos-hro-cross-c03_negro-mate_izquierda-v7.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-KONTROL-819",
+      "category": "cascos",
+      "brand": "KONTROL",
+      "model": "819",
+      "type": "Cross",
+      "description": "KONTROL 819 Cross",
+      "basePrice": 250000,
+      "colors": [
+        "Negro con Azul"
+      ],
+      "sizes": [
+        "M"
+      ],
+      "variants": [
+        {
+          "sku": "cas88",
+          "color": "Negro con Azul",
+          "size": "M",
+          "stock": 1,
+          "price": 250000,
+          "cost": 170000
+        }
+      ]
+    },
+    {
+      "code": "CASCOS-HRO-506",
+      "category": "cascos",
+      "brand": "HRO",
+      "model": "506",
+      "type": "Cerrado",
+      "description": "HRO 506 Cerrado",
+      "basePrice": 140000,
+      "colors": [
+        "Negro con Azul",
+        "Negro con Morado",
+        "Negro Mate"
+      ],
+      "sizes": [
+        "XL",
+        "M"
+      ],
+      "variants": [
+        {
+          "sku": "cas89",
+          "color": "Negro con Azul",
+          "size": "XL",
+          "stock": 1,
+          "price": 270000,
+          "cost": 175000
+        },
+        {
+          "sku": "cas90",
+          "color": "Negro con Azul",
+          "size": "M",
+          "stock": 1,
+          "price": 270000,
+          "cost": 175000
+        },
+        {
+          "sku": "cas91",
+          "color": "Negro con Morado",
+          "size": "M",
+          "stock": 1,
+          "price": 140000,
+          "cost": 96000
+        }
+      ],
+      "imagesByColor": {
+        "Negro con Morado": [
+          "/__l5e/assets-v1/4f2df3fd-8f9b-45ce-9293-d4bc39a6d09d/cascos-hro-506_negro-con-morado_derecha-v7.jpeg",
+          "/__l5e/assets-v1/afc6f7e6-f924-4a66-b281-aa5eb2e63a70/cascos-hro-506_negro-con-morado_izauierda-v7.jpeg"
+        ],
+        "Negro Mate": [
+          "/__l5e/assets-v1/5a9e56d2-9ea7-4b0c-ad84-fc57037bdee7/cascos-hro-506_negro-mate_derecha-v7.jpeg",
+          "/__l5e/assets-v1/2fe2ffd1-2cb7-412c-9669-b8fc93dc9a44/cascos-hro-506_negro-mate_izquierda-v7.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-TATTO-SK3",
+      "category": "cascos",
+      "brand": "TATTO",
+      "model": "SK3",
+      "type": "Abierto",
+      "description": "TATTO SK3 Abierto",
+      "basePrice": 140000,
+      "colors": [
+        "Morado"
+      ],
+      "sizes": [
+        "L"
+      ],
+      "variants": [
+        {
+          "sku": "cas92",
+          "color": "Morado",
+          "size": "L",
+          "stock": 1,
+          "price": 140000,
+          "cost": 96000
+        }
+      ],
+      "imagesByColor": {
+        "Morado": [
+          "/__l5e/assets-v1/d796fb97-4223-4e53-be73-652836ee1e8f/cascos-tatto-sk3_morado_derecha-v8.jpeg",
+          "/__l5e/assets-v1/9034069e-f1d1-40ec-b169-6210837cefc9/cascos-tatto-sk3_morado_izquierda-v8.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-TATTO-SK4",
+      "category": "cascos",
+      "brand": "TATTO",
+      "model": "SK4",
+      "type": "Abierto",
+      "description": "TATTO SK4 Abierto",
+      "basePrice": 140000,
+      "colors": [
+        "Morado"
+      ],
+      "sizes": [
+        "M"
+      ],
+      "variants": [
+        {
+          "sku": "cas93",
+          "color": "Morado",
+          "size": "M",
+          "stock": 1,
+          "price": 140000,
+          "cost": 96000
+        }
+      ],
+      "imagesByColor": {
+        "Morado": [
+          "/__l5e/assets-v1/4d88e169-0a48-4087-bb4c-a6ffb2d96471/cascos-tatto-sk4_morado_derecha-v7.jpeg",
+          "/__l5e/assets-v1/ecc99735-36fd-409e-badc-cf078ddaf90f/cascos-tatto-sk4_morado_izquierda-v7.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-TATTO-SK5",
+      "category": "cascos",
+      "brand": "TATTO",
+      "model": "SK5",
+      "type": "Abierto",
+      "description": "TATTO SK5 Abierto",
+      "basePrice": 140000,
+      "colors": [
+        "Blanco con Morado"
+      ],
+      "sizes": [
+        "M"
+      ],
+      "variants": [
+        {
+          "sku": "cas94",
+          "color": "Blanco con Morado",
+          "size": "M",
+          "stock": 1,
+          "price": 140000,
+          "cost": 96000
+        }
+      ],
+      "imagesByColor": {
+        "Blanco con Morado": [
+          "/__l5e/assets-v1/e48cd164-1a66-4b76-9f7b-9f08e7bef56b/cascos-tatto-sk5_blanco-con-morado_derecha-v7.jpeg",
+          "/__l5e/assets-v1/2519cd16-0aa0-4d8f-9ccf-456fc93f4daf/cascos-tatto-sk5_blanco-con-morado_izquierda-v7.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-TATTO-SK6",
+      "category": "cascos",
+      "brand": "TATTO",
+      "model": "SK6",
+      "type": "Abierto",
+      "description": "TATTO SK6 Abierto",
+      "basePrice": 140000,
+      "colors": [
+        "Menta"
+      ],
+      "sizes": [
+        "S"
+      ],
+      "variants": [
+        {
+          "sku": "cas95",
+          "color": "Menta",
+          "size": "S",
+          "stock": 1,
+          "price": 140000,
+          "cost": 96000
+        }
+      ],
+      "imagesByColor": {
+        "Menta": [
+          "/__l5e/assets-v1/ca258c39-3c3c-4c67-84d1-a53481615a65/cascos-tatto-sk6_menta_derecha-v7.jpeg",
+          "/__l5e/assets-v1/84f1974d-2b89-4fe2-b7a4-82b75d339420/cascos-tatto-sk6_menta_izquierda-v7.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-TATTO-SK7",
+      "category": "cascos",
+      "brand": "TATTO",
+      "model": "SK7",
+      "type": "Abierto",
+      "description": "TATTO SK7 Abierto",
+      "basePrice": 140000,
+      "colors": [
+        "Rosado"
+      ],
+      "sizes": [
+        "M"
+      ],
+      "variants": [
+        {
+          "sku": "cas96",
+          "color": "Rosado",
+          "size": "M",
+          "stock": 1,
+          "price": 140000,
+          "cost": 96000
+        }
+      ],
+      "imagesByColor": {
+        "Rosado": [
+          "/__l5e/assets-v1/556be656-34b9-4447-b31f-383d5b881174/cascos-tatto-sk7_rosado_derecha-v7.jpeg",
+          "/__l5e/assets-v1/fec3c10e-e19c-40d8-9b23-bf175bea0aef/cascos-tatto-sk7_rosado_izquierda-v7.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-TATTO-SK8",
+      "category": "cascos",
+      "brand": "TATTO",
+      "model": "SK8",
+      "type": "Abierto",
+      "description": "TATTO SK8 Abierto",
+      "basePrice": 140000,
+      "colors": [
+        "Azul"
+      ],
+      "sizes": [
+        "L"
+      ],
+      "variants": [
+        {
+          "sku": "cas97",
+          "color": "Azul",
+          "size": "L",
+          "stock": 1,
+          "price": 140000,
+          "cost": 96000
+        }
+      ],
+      "imagesByColor": {
+        "Azul": [
+          "/__l5e/assets-v1/3b3968bd-a178-4edd-8ec3-a21660b2b45d/cascos-tatto-sk8_azul_derecha-v7.jpeg",
+          "/__l5e/assets-v1/791141ee-cf2a-411d-8fae-474fa7fb096f/cascos-tatto-sk8_azul_izquierda-v7.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-SHAFT-PRO-240",
+      "category": "cascos",
+      "brand": "SHAFT PRO",
+      "model": "240",
+      "type": "Abierto",
+      "description": "SHAFT PRO 240 Abierto",
+      "basePrice": 450000,
+      "colors": [
+        "Negro",
+        "Gris",
+        "Negro Mate"
+      ],
+      "sizes": [
+        "M"
+      ],
+      "variants": [
+        {
+          "sku": "cas98",
+          "color": "Negro",
+          "size": "M",
+          "stock": 2,
+          "price": 450000,
+          "cost": 325000
+        },
+        {
+          "sku": "cas99",
+          "color": "Gris",
+          "size": "M",
+          "stock": 1,
+          "price": 450000,
+          "cost": 340000
+        }
+      ],
+      "imagesByColor": {
+        "Gris": [
+          "/__l5e/assets-v1/a691c39e-40fb-4638-8611-078366c2428d/cascos-shaft-pro-240_gris_derecha-v7.jpeg",
+          "/__l5e/assets-v1/d4312d2a-0218-42c2-b648-f5a257fe6c3f/cascos-shaft-pro-240_gris_izquierda-v7.jpeg"
+        ],
+        "Negro Mate": [
+          "/__l5e/assets-v1/225ec4ea-7e3e-4315-bb23-1f31386d71b5/cascos-shaft-pro-240_negro-mate_derecha-v7.jpeg",
+          "/__l5e/assets-v1/451fa055-537e-4011-b0f2-39dd258a0bc0/cascos-shaft-pro-240_negro-mate_izquierda-v7.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-SHAFT-526",
+      "category": "cascos",
+      "brand": "SHAFT",
+      "model": "526",
+      "type": "Cerrado",
+      "description": "SHAFT 526 Cerrado",
+      "basePrice": 410000,
+      "colors": [
+        "Negro con Azul",
+        "Negro Mate"
+      ],
+      "sizes": [
+        "S"
+      ],
+      "variants": [
+        {
+          "sku": "cas100",
+          "color": "Negro con Azul",
+          "size": "S",
+          "stock": 1,
+          "price": 410000,
+          "cost": 310000
+        }
+      ],
+      "imagesByColor": {
+        "Negro Mate": [
+          "/__l5e/assets-v1/5424f940-a9ae-4e3e-99fc-b8ccca0cf418/cascos-shaft-526_negro-mate_derecha-v7.jpeg",
+          "/__l5e/assets-v1/4c85b26b-884d-4bc8-883b-e8dd16f1c5f0/cascos-shaft-526_negro-mate_izquierda-v7.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-SHAFT-582",
+      "category": "cascos",
+      "brand": "SHAFT",
+      "model": "582",
+      "type": "Cerrado",
+      "description": "SHAFT 582 Cerrado",
+      "basePrice": 490000,
+      "colors": [
+        "Cartoon"
+      ],
+      "sizes": [
+        "L"
+      ],
+      "variants": [
+        {
+          "sku": "cas101",
+          "color": "Cartoon",
+          "size": "L",
+          "stock": 1,
+          "price": 490000,
+          "cost": 390000
+        }
+      ],
+      "imagesByColor": {
+        "Cartoon": [
+          "/__l5e/assets-v1/29da8f70-5227-48ea-8874-19c6f8e281eb/cascos-shaft-582_cartoon_derecha-v8.jpeg",
+          "/__l5e/assets-v1/8d86fb02-8c1e-4229-af5b-fd702f74fc4d/cascos-shaft-582_cartoon_izquierda-v8.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-SHAFT-549",
+      "category": "cascos",
+      "brand": "SHAFT",
+      "model": "549",
+      "type": "Cerrado",
+      "description": "SHAFT 549 Cerrado",
+      "basePrice": 350000,
+      "colors": [
+        "Azul",
+        "Calcomanía"
+      ],
+      "sizes": [
+        "L"
+      ],
+      "variants": [
+        {
+          "sku": "cas102",
+          "color": "Azul",
+          "size": "L",
+          "stock": 1,
+          "price": 350000,
+          "cost": 250000
+        }
+      ],
+      "imagesByColor": {
+        "Calcomanía": [
+          "/__l5e/assets-v1/21c10eb1-ef3a-4580-8b4b-de395b77b3fe/cascos-shaft-549_calcomania_derecha-v8.jpeg",
+          "/__l5e/assets-v1/3e9cdf89-73ff-43ae-be85-203546b110a4/cascos-shaft-549_calcomania_izquierda-v8.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-SHAFT-502",
+      "category": "cascos",
+      "brand": "SHAFT",
+      "model": "502",
+      "type": "Cerrado",
+      "description": "SHAFT 502 Cerrado",
+      "basePrice": 350000,
+      "colors": [
+        "Azul",
+        "Morado",
+        "Negro con Rojo"
+      ],
+      "sizes": [
+        "L",
+        "M"
+      ],
+      "variants": [
+        {
+          "sku": "cas103",
+          "color": "Azul",
+          "size": "L",
+          "stock": 0,
+          "price": 350000,
+          "cost": 240000
+        },
+        {
+          "sku": "cas104",
+          "color": "Morado",
+          "size": "L",
+          "stock": 1,
+          "price": 350000,
+          "cost": 240000
+        },
+        {
+          "sku": "cas105",
+          "color": "Negro con Rojo",
+          "size": "M",
+          "stock": 2,
+          "price": 350000,
+          "cost": 240000
+        }
+      ],
+      "imagesByColor": {
+        "Azul": [
+          "/__l5e/assets-v1/f10c5863-dc13-41c6-9952-1dca232e87f9/cascos-shaft-502_azul_derecha-v8.jpeg",
+          "/__l5e/assets-v1/860edb37-ddab-4872-b042-81a1c7ccb225/cascos-shaft-502_azul_izquierda-v8.jpeg"
+        ],
+        "Morado": [
+          "/__l5e/assets-v1/0431a20d-ebd3-4efa-8d41-362daee1c4e4/cascos-shaft-502_morado_derecha-v8.jpeg",
+          "/__l5e/assets-v1/881a0670-bdc3-4a0d-8711-b7328b077f7c/cascos-shaft-502_morado_izquierda-v8.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-SHAFT-596",
+      "category": "cascos",
+      "brand": "SHAFT",
+      "model": "596",
+      "type": "Cerrado",
+      "description": "SHAFT 596 Cerrado",
+      "basePrice": 390000,
+      "colors": [
+        "Negro",
+        "Azul",
+        "Negro Mate"
+      ],
+      "sizes": [
+        "XL"
+      ],
+      "variants": [
+        {
+          "sku": "cas106",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 2,
+          "price": 390000,
+          "cost": 300000
+        },
+        {
+          "sku": "cas107",
+          "color": "Azul",
+          "size": "XL",
+          "stock": 1,
+          "price": 390000,
+          "cost": 300000
+        }
+      ],
+      "imagesByColor": {
+        "Azul": [
+          "/__l5e/assets-v1/73a93631-d46f-4ddb-8d8f-233e5b5c93d9/cascos-shaft-596_azul_derecha-v8.jpeg",
+          "/__l5e/assets-v1/696ca875-fc83-4aec-9c06-fad0eb9625c9/cascos-shaft-596_azul_izquierda-v8.jpeg"
+        ],
+        "Negro Mate": [
+          "/__l5e/assets-v1/aacd0208-1701-43bb-b35e-f37cab89dbe5/cascos-shaft-596_negro-mate_derecha-v8.jpeg",
+          "/__l5e/assets-v1/2365bfa2-da93-4e1f-b2c4-01ca09dc5279/cascos-shaft-596_negro-mate_izquierda-v8.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-PRORIDER-716",
+      "category": "cascos",
+      "brand": "PRORIDER",
+      "model": "716",
+      "type": "Cerrado",
+      "description": "PRORIDER 716 Cerrado",
+      "basePrice": 330000,
+      "colors": [
+        "Negro",
+        "Azul con Amarillo",
+        "Negro Brillo"
+      ],
+      "sizes": [
+        "L",
+        "M"
+      ],
+      "variants": [
+        {
+          "sku": "cas108",
+          "color": "Negro",
+          "size": "L",
+          "stock": 1,
+          "price": 330000,
+          "cost": 230000
+        },
+        {
+          "sku": "cas109",
+          "color": "Azul con Amarillo",
+          "size": "M",
+          "stock": 1,
+          "price": 330000,
+          "cost": 230000
+        }
+      ],
+      "imagesByColor": {
+        "Negro Brillo": [
+          "/__l5e/assets-v1/d9c47295-2170-46e6-b609-7d7d955e1ca4/cascos-prorider-716_negro-brillo_derecha-v8.jpeg",
+          "/__l5e/assets-v1/3a43028e-d325-4314-88fc-d17e0599361d/cascos-prorider-716_negro-brillo_izquierda-v8.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CASCOS-PRORIDER-713",
+      "category": "cascos",
+      "brand": "PRORIDER",
+      "model": "713",
+      "type": "Cerrado",
+      "description": "PRORIDER 713 Cerrado",
+      "basePrice": 330000,
+      "colors": [
+        "Morado"
+      ],
+      "sizes": [
+        "M"
+      ],
+      "variants": [
+        {
+          "sku": "cas110",
+          "color": "Morado",
+          "size": "M",
+          "stock": 1,
+          "price": 330000,
+          "cost": 230000
+        }
+      ],
+      "imagesByColor": {
+        "Morado": [
+          "/__l5e/assets-v1/a228d761-17f9-4db6-bbb7-3d88ded0e279/cascos-prorider-713_morado_derecha-v8.jpeg",
+          "/__l5e/assets-v1/0e09f12d-6fe3-43e7-af51-3e3ce7311395/cascos-prorider-713_morado_izquierda-v8.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "MALETEROS-STRONG-45L",
+      "category": "maleteros",
+      "brand": "STRONG",
+      "model": "45L",
+      "type": "45L",
+      "description": "STRONG 45L Lujo",
+      "basePrice": 240000,
+      "colors": [
+        "Negro"
+      ],
+      "sizes": [
+        "45L"
+      ],
+      "variants": [
+        {
+          "sku": "mat02",
+          "color": "Negro",
+          "size": "45L",
+          "stock": 1,
+          "price": 240000,
+          "cost": 145000
+        }
+      ],
+      "imagesByColor": {
+        "Negro": [
+          "/images/Maleteros-Capacity/45L/WhatsApp Image 2026-07-06 at 11.36.05 AM.jpeg",
+          "/images/Maleteros-Capacity/45L/WhatsApp Image 2026-07-06 at 11.36.06 AM (1).jpeg",
+          "/images/Maleteros-Capacity/45L/WhatsApp Image 2026-07-06 at 11.36.06 AM.jpeg",
+          "/images/Maleteros-Capacity/45L/WhatsApp Image 2026-07-06 at 11.37.07 AM.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "MALETEROS-TOMCAT-40L",
+      "category": "maleteros",
+      "brand": "TOMCAT",
+      "model": "40L",
+      "type": "40L",
+      "description": "TOMCAT 40L Sencillo",
+      "basePrice": 180000,
+      "colors": [
+        "Negro con Rojo"
+      ],
+      "sizes": [
+        "40L"
+      ],
+      "variants": [
+        {
+          "sku": "mat03",
+          "color": "Negro con Rojo",
+          "size": "40L",
+          "stock": 0,
+          "price": 180000,
+          "cost": 140000
+        }
+      ],
+      "imagesByColor": {
+        "Negro con Rojo": [
+          "/images/Maleteros-Capacity/40L/frontal.jpeg",
+          "/images/Maleteros-Capacity/40L/abierto.jpeg",
+          "/images/Maleteros-Capacity/40L/derecha.jpeg",
+          "/images/Maleteros-Capacity/40L/izquierda.jpeg",
+          "/images/Maleteros-Capacity/40L/trasera.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "MALETEROS-TOMCAT-35L",
+      "category": "maleteros",
+      "brand": "TOMCAT",
+      "model": "35L",
+      "type": "35L",
+      "description": "TOMCAT 35L Sencillo",
+      "basePrice": 130000,
+      "colors": [
+        "Negro con Gris"
+      ],
+      "sizes": [
+        "35L"
+      ],
+      "variants": [
+        {
+          "sku": "base01",
+          "color": "Negro con Gris",
+          "size": "35L",
+          "stock": 1,
+          "price": 130000,
+          "cost": 85000
+        }
+      ],
+      "imagesByColor": {
+        "Negro con Gris": [
+          "/images/Maleteros-Capacity/35L/frontal.png",
+          "/images/Maleteros-Capacity/35L/abierto.jpeg",
+          "/images/Maleteros-Capacity/35L/lateral.jpeg",
+          "/images/Maleteros-Capacity/35L/lateral2.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "BOTAS-JASS-LLUVIA",
+      "category": "botas",
+      "brand": "JASS",
+      "model": "Lluvia",
+      "type": "Siliconado",
+      "description": "JASS Lluvia Siliconado",
+      "basePrice": 40000,
+      "colors": [
+        "Negro"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXXL",
+        "S",
+        "XXL"
+      ],
+      "variants": [
+        {
+          "sku": "bot02",
+          "color": "Negro",
+          "size": "M",
+          "stock": 2,
+          "price": 40000,
+          "cost": 20000
+        },
+        {
+          "sku": "bot03",
+          "color": "Negro",
+          "size": "L",
+          "stock": 2,
+          "price": 40000,
+          "cost": 20000
+        },
+        {
+          "sku": "bot04",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 1,
+          "price": 40000,
+          "cost": 20000
+        },
+        {
+          "sku": "bot05",
+          "color": "Negro",
+          "size": "XXXL",
+          "stock": 1,
+          "price": 40000,
+          "cost": 20000
+        },
+        {
+          "sku": "bot06",
+          "color": "Negro",
+          "size": "S",
+          "stock": 2,
+          "price": 45000,
+          "cost": 23000
+        },
+        {
+          "sku": "bot07",
+          "color": "Negro",
+          "size": "M",
+          "stock": 1,
+          "price": 45000,
+          "cost": 23000
+        },
+        {
+          "sku": "mal01",
+          "color": "Negro",
+          "size": "XXL",
+          "stock": 3,
+          "price": 45000,
+          "cost": 23000
+        }
+      ]
+    },
+    {
+      "code": "MALETEROS-ALPINESTA-ALFORJA",
+      "category": "maleteros",
+      "brand": "ALPINESTA",
+      "model": "Alforja",
+      "type": "Maletero",
+      "description": "ALPINESTA Alforja Maletero",
+      "basePrice": 150000,
+      "colors": [
+        "Negro"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "rod01",
+          "color": "Negro",
+          "size": "Única",
+          "stock": 1,
+          "price": 150000,
+          "cost": 100000
+        }
+      ],
+      "imagesByColor": {
+        "Negro": [
+          "/images/Maleteros/Alforja/WhatsApp Image 2026-07-07 at 11.50.32 AM.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CHALECOS-JASS",
+      "category": "chalecos",
+      "brand": "JASS",
+      "model": "—",
+      "type": "De Tira",
+      "description": "JASS — De Tira",
+      "basePrice": 20000,
+      "colors": [
+        "Negro",
+        "gris con rosado"
+      ],
+      "sizes": [
+        "Única",
+        "unica"
+      ],
+      "variants": [
+        {
+          "sku": "cha02",
+          "color": "Negro",
+          "size": "Única",
+          "stock": 8,
+          "price": 20000,
+          "cost": 8000
+        },
+        {
+          "sku": "cha04",
+          "color": "gris con rosado",
+          "size": "unica",
+          "stock": 1,
+          "price": 40000,
+          "cost": 15000
+        },
+        {
+          "sku": "gu01",
+          "color": "Negro",
+          "size": "Única",
+          "stock": 5,
+          "price": 45000,
+          "cost": 25000
+        }
+      ],
+      "imagesByColor": {
+        "gris con rosado": [
+          "/images/Chalecos/jass/de tira/gris.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CHALECOS-PLAYBOY",
+      "category": "chalecos",
+      "brand": "PLAYBOY",
+      "model": "—",
+      "type": "Con Más Reflectivo",
+      "description": "PLAYBOY — Con Más Reflectivo",
+      "basePrice": 20000,
+      "colors": [
+        "Negro"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "cha03",
+          "color": "Negro",
+          "size": "Única",
+          "stock": 4,
+          "price": 30000,
+          "cost": 15000
+        },
+        {
+          "sku": "cha05",
+          "color": "Negro",
+          "size": "Única",
+          "stock": 4,
+          "price": 20000,
+          "cost": 8000
+        }
+      ],
+      "imagesByColor": {
+        "Negro": [
+          "/images/Chalecos/playboy/con mas reflectivo/WhatsApp Image 2026-07-07 at 11.42.16 AM.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "GUANTES-SITIN",
+      "category": "guantes",
+      "brand": "SITIN",
+      "model": "—",
+      "type": "Protección",
+      "description": "SITIN — Protección",
+      "basePrice": 63000,
+      "colors": [
+        "Negro"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "variants": [
+        {
+          "sku": "gu02",
+          "color": "Negro",
+          "size": "S",
+          "stock": 1,
+          "price": 63000,
+          "cost": 33000
+        },
+        {
+          "sku": "gu03",
+          "color": "Negro",
+          "size": "M",
+          "stock": 2,
+          "price": 63000,
+          "cost": 33000
+        },
+        {
+          "sku": "gu04",
+          "color": "Negro",
+          "size": "L",
+          "stock": 2,
+          "price": 63000,
+          "cost": 33000
+        },
+        {
+          "sku": "gu05",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 2,
+          "price": 63000,
+          "cost": 33000
+        },
+        {
+          "sku": "gu06",
+          "color": "Negro",
+          "size": "XXL",
+          "stock": 2,
+          "price": 63000,
+          "cost": 33000
+        },
+        {
+          "sku": "gu07",
+          "color": "Negro",
+          "size": "L",
+          "stock": 1,
+          "price": 95000,
+          "cost": 55000
+        },
+        {
+          "sku": "gua08",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 1,
+          "price": 95000,
+          "cost": 55000
+        },
+        {
+          "sku": "gua09",
+          "color": "Negro",
+          "size": "L",
+          "stock": 1,
+          "price": 95000,
+          "cost": 55000
+        }
+      ]
+    },
+    {
+      "code": "GUANTES-SOMI",
+      "category": "guantes",
+      "brand": "SOMI",
+      "model": "—",
+      "type": "Protección",
+      "description": "SOMI — Protección",
+      "basePrice": 68000,
+      "colors": [
+        "Negro"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "variants": [
+        {
+          "sku": "gua10",
+          "color": "Negro",
+          "size": "M",
+          "stock": 2,
+          "price": 68000,
+          "cost": 35000
+        },
+        {
+          "sku": "gua11",
+          "color": "Negro",
+          "size": "L",
+          "stock": 3,
+          "price": 68000,
+          "cost": 35000
+        },
+        {
+          "sku": "gua12",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 2,
+          "price": 68000,
+          "cost": 35000
+        }
+      ]
+    },
+    {
+      "code": "GUANTES-FOX",
+      "category": "guantes",
+      "brand": "FOX",
+      "model": "—",
+      "type": "Sencillo",
+      "description": "FOX — Sencillo",
+      "basePrice": 68000,
+      "colors": [
+        "Negro"
+      ],
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "variants": [
+        {
+          "sku": "gua13",
+          "color": "Negro",
+          "size": "M",
+          "stock": 1,
+          "price": 68000,
+          "cost": 35000
+        },
+        {
+          "sku": "gua14",
+          "color": "Negro",
+          "size": "L",
+          "stock": 1,
+          "price": 68000,
+          "cost": 35000
+        }
+      ]
+    },
+    {
+      "code": "GUANTES-STRONG",
+      "category": "guantes",
+      "brand": "STRONG",
+      "model": "—",
+      "type": "Protección",
+      "description": "STRONG — Protección",
+      "basePrice": 55000,
+      "colors": [
+        "Negro"
+      ],
+      "sizes": [
+        "L",
+        "XL"
+      ],
+      "variants": [
+        {
+          "sku": "gua15",
+          "color": "Negro",
+          "size": "L",
+          "stock": 2,
+          "price": 55000,
+          "cost": 25000
+        },
+        {
+          "sku": "gua16",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 2,
+          "price": 55000,
+          "cost": 25000
+        }
+      ]
+    },
+    {
+      "code": "GUANTES-ROMIQUER-LARGO",
+      "category": "guantes",
+      "brand": "ROMIQUER",
+      "model": "Largo",
+      "type": "Protección",
+      "description": "ROMIQUER Largo Protección",
+      "basePrice": 35000,
+      "colors": [
+        "Negro"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "variants": [
+        {
+          "sku": "gua17",
+          "color": "Negro",
+          "size": "M",
+          "stock": 1,
+          "price": 35000,
+          "cost": 18000
+        },
+        {
+          "sku": "gua18",
+          "color": "Negro",
+          "size": "L",
+          "stock": 2,
+          "price": 35000,
+          "cost": 18000
+        },
+        {
+          "sku": "gua19",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 2,
+          "price": 35000,
+          "cost": 18000
+        }
+      ]
+    },
+    {
+      "code": "GUANTES-ROMIQUER-CORTO",
+      "category": "guantes",
+      "brand": "ROMIQUER",
+      "model": "Corto",
+      "type": "Protección",
+      "description": "ROMIQUER Corto Protección",
+      "basePrice": 35000,
+      "colors": [
+        "Negro"
+      ],
+      "sizes": [
+        "S",
+        "L",
+        "XL"
+      ],
+      "variants": [
+        {
+          "sku": "gua20",
+          "color": "Negro",
+          "size": "S",
+          "stock": 2,
+          "price": 35000,
+          "cost": 18000
+        },
+        {
+          "sku": "gua21",
+          "color": "Negro",
+          "size": "L",
+          "stock": 1,
+          "price": 35000,
+          "cost": 18000
+        },
+        {
+          "sku": "acce01",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 2,
+          "price": 35000,
+          "cost": 18000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-LLAVEROS",
+      "category": "accesorios",
+      "brand": "LLAVEROS",
+      "model": "—",
+      "type": "Resorte",
+      "description": "LLAVEROS — Resorte",
+      "basePrice": 4000,
+      "colors": [
+        "Negro",
+        "Combinado",
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce02",
+          "color": "Negro",
+          "size": "Única",
+          "stock": 14,
+          "price": 6000,
+          "cost": 3000
+        },
+        {
+          "sku": "acce03",
+          "color": "Combinado",
+          "size": "Única",
+          "stock": 8,
+          "price": 4000,
+          "cost": 2000
+        },
+        {
+          "sku": "acce18",
+          "color": "Único",
+          "size": "Única",
+          "stock": 4,
+          "price": 10000,
+          "cost": 5000
+        }
+      ],
+      "imagesByColor": {
+        "Negro": [
+          "/__l5e/assets-v1/96257bf3-c697-4fbe-b22d-03cc123ad62b/accesorios-llaveros-1.jpg",
+          "/__l5e/assets-v1/73a97d1b-1484-4409-a075-a8caf9ac6ebb/accesorios-llaveros-2.jpg",
+          "/__l5e/assets-v1/2acfe37a-0298-4483-925d-f20b11856ea5/accesorios-llaveros-3.jpg",
+          "/__l5e/assets-v1/f5aae9f3-8119-4d01-a6ae-921f40bae579/accesorios-llaveros-4.jpg",
+          "/__l5e/assets-v1/35255849-973c-4927-8097-3babe0eaaad2/accesorios-llaveros-5.jpg",
+          "/__l5e/assets-v1/3cd6b052-4512-4952-b0d5-9c47c715f06d/accesorios-llaveros-6.jpg",
+          "/__l5e/assets-v1/4179d2d9-ed89-47d1-b84e-4ff3e6bd79c9/accesorios-llaveros-7.jpg",
+          "/__l5e/assets-v1/1c13ab99-69f2-45a2-a0a6-805bea3ef16e/accesorios-llaveros-8.jpg",
+          "/__l5e/assets-v1/7e7b083a-f9cc-4ae0-929f-da9d45065e26/accesorios-llaveros-9.jpg",
+          "/__l5e/assets-v1/02277b45-6b4c-4b53-8e1b-f661ce328c24/accesorios-llaveros-10.jpg"
+        ]
+      }
+    },
+    {
+      "code": "ACCESORIOS-GUALLA",
+      "category": "accesorios",
+      "brand": "GUALLA",
+      "model": "—",
+      "type": "Llave",
+      "description": "GUALLA — Llave",
+      "basePrice": 20000,
+      "colors": [
+        "Negro"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce04",
+          "color": "Negro",
+          "size": "Única",
+          "stock": 2,
+          "price": 20000,
+          "cost": 10000
+        },
+        {
+          "sku": "acce05",
+          "color": "Negro",
+          "size": "Única",
+          "stock": 2,
+          "price": 20000,
+          "cost": 12000
+        }
+      ],
+      "imagesByColor": {
+        "Negro": [
+          "/__l5e/assets-v1/320c729a-c9dc-402a-8d66-25707b95c38e/accesorios-gualla-1.jpg"
+        ]
+      }
+    },
+    {
+      "code": "ACCESORIOS-PULPO-TIRA",
+      "category": "accesorios",
+      "brand": "PULPO",
+      "model": "Tira",
+      "type": "Grueso",
+      "description": "PULPO Tira Grueso",
+      "basePrice": 10000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce06",
+          "color": "Único",
+          "size": "Única",
+          "stock": 10,
+          "price": 10000,
+          "cost": 5000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-TAPA-TORNILLO",
+      "category": "accesorios",
+      "brand": "TAPA",
+      "model": "Tornillo",
+      "type": "Lujo",
+      "description": "TAPA Tornillo Lujo",
+      "basePrice": 20000,
+      "colors": [
+        "Negro"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce07",
+          "color": "Negro",
+          "size": "Única",
+          "stock": 4,
+          "price": 20000,
+          "cost": 7000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-CANDADO-DISCO",
+      "category": "accesorios",
+      "brand": "CANDADO",
+      "model": "Disco",
+      "type": "Normal",
+      "description": "CANDADO Disco Normal",
+      "basePrice": 18000,
+      "colors": [
+        "Negro"
+      ],
+      "sizes": [
+        "Pequeño",
+        "Grande"
+      ],
+      "variants": [
+        {
+          "sku": "acce08",
+          "color": "Negro",
+          "size": "Pequeño",
+          "stock": 2,
+          "price": 18000,
+          "cost": 8000
+        },
+        {
+          "sku": "acce09",
+          "color": "Negro",
+          "size": "Grande",
+          "stock": 2,
+          "price": 55000,
+          "cost": 34000
+        }
+      ],
+      "imagesByColor": {
+        "Negro": [
+          "/__l5e/assets-v1/662c820d-10ac-4719-bef6-46274d38e14e/accesorios-candado-disco-1.jpg"
+        ]
+      }
+    },
+    {
+      "code": "ACCESORIOS-ESPEJO",
+      "category": "accesorios",
+      "brand": "ESPEJO",
+      "model": "—",
+      "type": "Alerón",
+      "description": "ESPEJO — Alerón",
+      "basePrice": 65000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce10",
+          "color": "Único",
+          "size": "Única",
+          "stock": 2,
+          "price": 65000,
+          "cost": 36000
+        }
+      ],
+      "imagesByColor": {
+        "Único": [
+          "/__l5e/assets-v1/bc53bc11-70ff-414d-98d0-48a632c4ab69/accesorios-espejo-1.jpg",
+          "/__l5e/assets-v1/d416e415-54e8-499a-bbf4-c97ef6f2c8da/accesorios-espejo-2.jpg",
+          "/__l5e/assets-v1/5ac4a248-1e9d-49f6-84bc-cd5c258b69ca/accesorios-espejo-3.jpg"
+        ]
+      }
+    },
+    {
+      "code": "ACCESORIOS-ESPEJO-DR",
+      "category": "accesorios",
+      "brand": "ESPEJO",
+      "model": "DR",
+      "type": "Moto",
+      "description": "ESPEJO DR Moto",
+      "basePrice": 35000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce11",
+          "color": "Único",
+          "size": "Única",
+          "stock": 1,
+          "price": 35000,
+          "cost": 18000
+        }
+      ],
+      "imagesByColor": {
+        "Único": [
+          "/__l5e/assets-v1/e5d0ba16-0b8c-454d-aa3c-839fb8181d21/accesorios-espejo-dr-1.jpg"
+        ]
+      }
+    },
+    {
+      "code": "ACCESORIOS-ESPEJO-AKT",
+      "category": "accesorios",
+      "brand": "ESPEJO",
+      "model": "AKT",
+      "type": "Moto",
+      "description": "ESPEJO AKT Moto",
+      "basePrice": 24000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce12",
+          "color": "Único",
+          "size": "Única",
+          "stock": 3,
+          "price": 24000,
+          "cost": 10000
+        }
+      ],
+      "imagesByColor": {
+        "Único": [
+          "/__l5e/assets-v1/a870213c-b342-4b6d-b749-5c46c733ef50/accesorios-espejo-akt-1.jpg"
+        ]
+      }
+    },
+    {
+      "code": "ACCESORIOS-CARGADOR-PARA-BEBE",
+      "category": "accesorios",
+      "brand": "CARGADOR",
+      "model": "Para Bebé",
+      "type": "Moto",
+      "description": "CARGADOR Para Bebé Moto",
+      "basePrice": 20000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce13",
+          "color": "Único",
+          "size": "Única",
+          "stock": 9,
+          "price": 20000,
+          "cost": 15000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-FORRO-NKD",
+      "category": "accesorios",
+      "brand": "FORRO",
+      "model": "NKD",
+      "type": "",
+      "description": "FORRO NKD",
+      "basePrice": 25000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce14",
+          "color": "Único",
+          "size": "Única",
+          "stock": 5,
+          "price": 25000,
+          "cost": 12000
+        }
+      ],
+      "imagesByColor": {
+        "Único": [
+          "/__l5e/assets-v1/8bd8512d-591e-4513-bfbe-8f68d0de6807/accesorios-forro-nkd-1.jpg",
+          "/__l5e/assets-v1/adc8f901-7617-4670-980d-c0527e00a34e/accesorios-forro-nkd-2.jpg",
+          "/__l5e/assets-v1/b1290a5e-328e-4402-9e59-e34c56a10f99/accesorios-forro-nkd-3.jpg",
+          "/__l5e/assets-v1/d68af5b2-b975-4c09-b612-e9921282f1d3/accesorios-forro-nkd-4.jpg"
+        ]
+      }
+    },
+    {
+      "code": "ACCESORIOS-FORRO-SCRYPTON",
+      "category": "accesorios",
+      "brand": "FORRO",
+      "model": "SCRYPTON",
+      "type": "Moto",
+      "description": "FORRO SCRYPTON Moto",
+      "basePrice": 25000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce15",
+          "color": "Único",
+          "size": "Única",
+          "stock": 2,
+          "price": 25000,
+          "cost": 12000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-FORRO-DR",
+      "category": "accesorios",
+      "brand": "FORRO",
+      "model": "DR",
+      "type": "Moto",
+      "description": "FORRO DR Moto",
+      "basePrice": 25000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce16",
+          "color": "Único",
+          "size": "Única",
+          "stock": 2,
+          "price": 25000,
+          "cost": 12000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-PROTECTOR-MANIGUETA",
+      "category": "accesorios",
+      "brand": "PROTECTOR",
+      "model": "Manigueta",
+      "type": "Moto",
+      "description": "PROTECTOR Manigueta Moto",
+      "basePrice": 10000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce17",
+          "color": "Único",
+          "size": "Única",
+          "stock": 7,
+          "price": 10000,
+          "cost": 4000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-TUBULAR-DAMA",
+      "category": "accesorios",
+      "brand": "TUBULAR",
+      "model": "Dama",
+      "type": "Largo",
+      "description": "TUBULAR Dama Largo",
+      "basePrice": 15000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce19",
+          "color": "Único",
+          "size": "Única",
+          "stock": 17,
+          "price": 15000,
+          "cost": 8000
+        },
+        {
+          "sku": "acce20",
+          "color": "Único",
+          "size": "Única",
+          "stock": 16,
+          "price": 18000,
+          "cost": 5000
+        },
+        {
+          "sku": "acce21",
+          "color": "Único",
+          "size": "Única",
+          "stock": 9,
+          "price": 22000,
+          "cost": 12000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-MANGAS",
+      "category": "accesorios",
+      "brand": "MANGAS",
+      "model": "—",
+      "type": "",
+      "description": "MANGAS —",
+      "basePrice": 12000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce22",
+          "color": "Único",
+          "size": "Única",
+          "stock": 6,
+          "price": 12000,
+          "cost": 6000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-BALACLAVA",
+      "category": "accesorios",
+      "brand": "BALACLAVA",
+      "model": "—",
+      "type": "",
+      "description": "BALACLAVA —",
+      "basePrice": 15000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce23",
+          "color": "Único",
+          "size": "Única",
+          "stock": 6,
+          "price": 15000,
+          "cost": 6000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-INTERCOMUNICADOR-Q58",
+      "category": "accesorios",
+      "brand": "INTERCOMUNICADOR",
+      "model": "Q58",
+      "type": "Duro",
+      "description": "INTERCOMUNICADOR Q58 Duro",
+      "basePrice": 110000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce24",
+          "color": "Único",
+          "size": "Única",
+          "stock": 2,
+          "price": 110000,
+          "cost": 80000
+        }
+      ],
+      "imagesByColor": {
+        "Único": [
+          "/__l5e/assets-v1/7a4d412b-bfb6-4866-9eda-35c7e47ba37a/accesorios-intercomunicador-q58-1.jpg",
+          "/__l5e/assets-v1/ebb32591-803f-45df-8e42-1daff30facb3/accesorios-intercomunicador-q58-2.jpg",
+          "/__l5e/assets-v1/6fc48395-972a-4e9f-8234-6dd18a61e3bd/accesorios-intercomunicador-q58-3.jpg"
+        ]
+      }
+    },
+    {
+      "code": "ACCESORIOS-INTERCOMUNICADOR-ANP12",
+      "category": "accesorios",
+      "brand": "INTERCOMUNICADOR",
+      "model": "ANP12",
+      "type": "Pro",
+      "description": "INTERCOMUNICADOR ANP12 Pro",
+      "basePrice": 100000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce25",
+          "color": "Único",
+          "size": "Única",
+          "stock": 0,
+          "price": 100000,
+          "cost": 60000
+        }
+      ],
+      "imagesByColor": {
+        "Único": [
+          "/__l5e/assets-v1/7e8b56c2-2eb0-4e00-89af-3d788cac3389/accesorios-intercomunicador-anp12-1.jpg",
+          "/__l5e/assets-v1/b3a5bf8d-0760-498c-9ad2-cf688759e3c7/accesorios-intercomunicador-anp12-2.jpg",
+          "/__l5e/assets-v1/89bfda1b-ed9b-4737-ad76-6bd2d42f781c/accesorios-intercomunicador-anp12-3.jpg"
+        ]
+      }
+    },
+    {
+      "code": "ACCESORIOS-PORTACELULAR-ANP132",
+      "category": "accesorios",
+      "brand": "PORTACELULAR",
+      "model": "ANP132",
+      "type": "Plástico",
+      "description": "PORTACELULAR ANP132 Plástico",
+      "basePrice": 40000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce26",
+          "color": "Único",
+          "size": "Única",
+          "stock": 1,
+          "price": 40000,
+          "cost": 25000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-EVILLA",
+      "category": "accesorios",
+      "brand": "EVILLA",
+      "model": "—",
+      "type": "Para Casco",
+      "description": "EVILLA — Para Casco",
+      "basePrice": 6000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce27",
+          "color": "Único",
+          "size": "Única",
+          "stock": 7,
+          "price": 6000,
+          "cost": 2000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-TAPA-M61",
+      "category": "accesorios",
+      "brand": "TAPA",
+      "model": "M61",
+      "type": "Para Casco",
+      "description": "TAPA M61 Para Casco",
+      "basePrice": 7000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce28",
+          "color": "Único",
+          "size": "Única",
+          "stock": 19,
+          "price": 7000,
+          "cost": 2000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-TORNILLO-905",
+      "category": "accesorios",
+      "brand": "TORNILLO",
+      "model": "905",
+      "type": "Para Casco",
+      "description": "TORNILLO 905 Para Casco",
+      "basePrice": 4000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce29",
+          "color": "Único",
+          "size": "Única",
+          "stock": 10,
+          "price": 4000,
+          "cost": 15000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-TAPA-3110",
+      "category": "accesorios",
+      "brand": "TAPA",
+      "model": "3110",
+      "type": "Para Casco",
+      "description": "TAPA 3110 Para Casco",
+      "basePrice": 4000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce30",
+          "color": "Único",
+          "size": "Única",
+          "stock": 53,
+          "price": 4000,
+          "cost": 2000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-TAPA-211",
+      "category": "accesorios",
+      "brand": "TAPA",
+      "model": "211",
+      "type": "Para Casco",
+      "description": "TAPA 211 Para Casco",
+      "basePrice": 7000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce31",
+          "color": "Único",
+          "size": "Única",
+          "stock": 17,
+          "price": 7000,
+          "cost": 2000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-TAPA-ICH-501",
+      "category": "accesorios",
+      "brand": "TAPA ICH",
+      "model": "501",
+      "type": "Para Casco",
+      "description": "TAPA ICH 501 Para Casco",
+      "basePrice": 4000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce33",
+          "color": "Único",
+          "size": "Única",
+          "stock": 12,
+          "price": 4000,
+          "cost": 2000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-TAPA-102",
+      "category": "accesorios",
+      "brand": "TAPA",
+      "model": "102",
+      "type": "Para Casco",
+      "description": "TAPA 102 Para Casco",
+      "basePrice": 6000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce34",
+          "color": "Único",
+          "size": "Única",
+          "stock": 27,
+          "price": 6000,
+          "cost": 2000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-SISTEMA-ICH-503",
+      "category": "accesorios",
+      "brand": "SISTEMA ICH",
+      "model": "503",
+      "type": "Para Casco",
+      "description": "SISTEMA ICH 503 Para Casco",
+      "basePrice": 12000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce35",
+          "color": "Único",
+          "size": "Única",
+          "stock": 23,
+          "price": 12000,
+          "cost": 5000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-JS-TUBO",
+      "category": "accesorios",
+      "brand": "JS",
+      "model": "Tubo",
+      "type": "Defensa Para Moto",
+      "description": "JS Tubo Defensa Para Moto",
+      "basePrice": 75000,
+      "colors": [
+        "Varios"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "acce37",
+          "color": "Varios",
+          "size": "Única",
+          "stock": 3,
+          "price": 75000,
+          "cost": 50000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-XSEGURO-926",
+      "category": "visores",
+      "brand": "XSEGURO",
+      "model": "926",
+      "type": "Transparente",
+      "description": "XSEGURO 926 Transparente",
+      "basePrice": 30000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor02",
+          "color": "Único",
+          "size": "Única",
+          "stock": 24,
+          "price": 30000,
+          "cost": 12000
+        },
+        {
+          "sku": "visor03",
+          "color": "Único",
+          "size": "Única",
+          "stock": 11,
+          "price": 30000,
+          "cost": 12000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-XSEGURO-921",
+      "category": "visores",
+      "brand": "XSEGURO",
+      "model": "921",
+      "type": "Transparente",
+      "description": "XSEGURO 921 Transparente",
+      "basePrice": 30000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor04",
+          "color": "Único",
+          "size": "Única",
+          "stock": 18,
+          "price": 30000,
+          "cost": 12000
+        },
+        {
+          "sku": "visor05",
+          "color": "Único",
+          "size": "Única",
+          "stock": 6,
+          "price": 30000,
+          "cost": 12000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-XSEGURO-920",
+      "category": "visores",
+      "brand": "XSEGURO",
+      "model": "920",
+      "type": "Oscuro",
+      "description": "XSEGURO 920 Oscuro",
+      "basePrice": 30000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor06",
+          "color": "Único",
+          "size": "Única",
+          "stock": 3,
+          "price": 30000,
+          "cost": 12000
+        },
+        {
+          "sku": "visor07",
+          "color": "Único",
+          "size": "Única",
+          "stock": 6,
+          "price": 30000,
+          "cost": 12000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-XSEGURO-923",
+      "category": "visores",
+      "brand": "XSEGURO",
+      "model": "923",
+      "type": "Transparente",
+      "description": "XSEGURO 923 Transparente",
+      "basePrice": 38000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor08",
+          "color": "Único",
+          "size": "Única",
+          "stock": 3,
+          "price": 38000,
+          "cost": 18000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-XSEGURO-918",
+      "category": "visores",
+      "brand": "XSEGURO",
+      "model": "918",
+      "type": "Transparente",
+      "description": "XSEGURO 918 Transparente",
+      "basePrice": 38000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor09",
+          "color": "Único",
+          "size": "Única",
+          "stock": 2,
+          "price": 38000,
+          "cost": 18000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-XSEGURO-911",
+      "category": "visores",
+      "brand": "XSEGURO",
+      "model": "911",
+      "type": "Transparente",
+      "description": "XSEGURO 911 Transparente",
+      "basePrice": 30000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor10",
+          "color": "Único",
+          "size": "Única",
+          "stock": 2,
+          "price": 30000,
+          "cost": 15000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-STRONG-M69",
+      "category": "visores",
+      "brand": "STRONG",
+      "model": "M69",
+      "type": "Transparente",
+      "description": "STRONG M69 Transparente",
+      "basePrice": 45000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor11",
+          "color": "Único",
+          "size": "Única",
+          "stock": 2,
+          "price": 45000,
+          "cost": 15000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-STRONG-M61",
+      "category": "visores",
+      "brand": "STRONG",
+      "model": "M61",
+      "type": "Tornasol",
+      "description": "STRONG M61 Tornasol",
+      "basePrice": 48000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor14",
+          "color": "Único",
+          "size": "Única",
+          "stock": 10,
+          "price": 48000,
+          "cost": 20000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-STRONG-632",
+      "category": "visores",
+      "brand": "STRONG",
+      "model": "632",
+      "type": "Oscuro",
+      "description": "STRONG 632 Oscuro",
+      "basePrice": 48000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor15",
+          "color": "Único",
+          "size": "Única",
+          "stock": 2,
+          "price": 48000,
+          "cost": 25000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-ICH-3110",
+      "category": "visores",
+      "brand": "ICH",
+      "model": "3110",
+      "type": "Transparente",
+      "description": "ICH 3110 Transparente",
+      "basePrice": 20000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor16",
+          "color": "Único",
+          "size": "Única",
+          "stock": 5,
+          "price": 20000,
+          "cost": 8000
+        },
+        {
+          "sku": "visor17",
+          "color": "Único",
+          "size": "Única",
+          "stock": 2,
+          "price": 20000,
+          "cost": 8000
+        },
+        {
+          "sku": "visor18",
+          "color": "Único",
+          "size": "Única",
+          "stock": 2,
+          "price": 30000,
+          "cost": 15000
+        },
+        {
+          "sku": "visor32",
+          "color": "Único",
+          "size": "Única",
+          "stock": 1,
+          "price": 20000,
+          "cost": 8000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-XONE-500",
+      "category": "visores",
+      "brand": "XONE",
+      "model": "500",
+      "type": "Tornasol",
+      "description": "XONE 500 Tornasol",
+      "basePrice": 48000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor19",
+          "color": "Único",
+          "size": "Única",
+          "stock": 0,
+          "price": 48000,
+          "cost": 25000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-SPORT-551",
+      "category": "visores",
+      "brand": "SPORT",
+      "model": "551",
+      "type": "Transparente",
+      "description": "SPORT 551 Transparente",
+      "basePrice": 48000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor20",
+          "color": "Único",
+          "size": "Única",
+          "stock": 0,
+          "price": 48000,
+          "cost": 28000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-SHOX-ROT",
+      "category": "visores",
+      "brand": "SHOX",
+      "model": "ROT",
+      "type": "Transparente",
+      "description": "SHOX ROT Transparente",
+      "basePrice": 48000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor21",
+          "color": "Único",
+          "size": "Única",
+          "stock": 1,
+          "price": 48000,
+          "cost": 25000
+        },
+        {
+          "sku": "visor22",
+          "color": "Único",
+          "size": "Única",
+          "stock": 1,
+          "price": 48000,
+          "cost": 25000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-SHOX-SISTEMA",
+      "category": "visores",
+      "brand": "SHOX",
+      "model": "SISTEMA",
+      "type": "Oscuro",
+      "description": "SHOX SISTEMA Oscuro",
+      "basePrice": 48000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor23",
+          "color": "Único",
+          "size": "Única",
+          "stock": 1,
+          "price": 48000,
+          "cost": 25000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-XCONTROL-M61",
+      "category": "visores",
+      "brand": "XCONTROL",
+      "model": "M61",
+      "type": "Tornasol",
+      "description": "XCONTROL M61 Tornasol",
+      "basePrice": 45000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor24",
+          "color": "Único",
+          "size": "Única",
+          "stock": 1,
+          "price": 45000,
+          "cost": 20000
+        },
+        {
+          "sku": "visor25",
+          "color": "Único",
+          "size": "Única",
+          "stock": 1,
+          "price": 45000,
+          "cost": 20000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-ICH-211",
+      "category": "visores",
+      "brand": "ICH",
+      "model": "211",
+      "type": "Oscuro",
+      "description": "ICH 211 Oscuro",
+      "basePrice": 45000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor26",
+          "color": "Único",
+          "size": "Única",
+          "stock": 2,
+          "price": 45000,
+          "cost": 20000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-ICH-102",
+      "category": "visores",
+      "brand": "ICH",
+      "model": "102",
+      "type": "Oscuro",
+      "description": "ICH 102 Oscuro",
+      "basePrice": 30000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor27",
+          "color": "Único",
+          "size": "Única",
+          "stock": 0,
+          "price": 30000,
+          "cost": 15000
+        },
+        {
+          "sku": "visor28",
+          "color": "Único",
+          "size": "Única",
+          "stock": 3,
+          "price": 50000,
+          "cost": 20000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-SHAFT-212",
+      "category": "visores",
+      "brand": "SHAFT",
+      "model": "212",
+      "type": "Oscuro",
+      "description": "SHAFT 212 Oscuro",
+      "basePrice": 60000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor29",
+          "color": "Único",
+          "size": "Única",
+          "stock": 1,
+          "price": 60000,
+          "cost": 35000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-GENERICO-905",
+      "category": "visores",
+      "brand": "GENERICO",
+      "model": "905",
+      "type": "Transparente",
+      "description": "GENERICO 905 Transparente",
+      "basePrice": 20000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor31",
+          "color": "Único",
+          "size": "Única",
+          "stock": 0,
+          "price": 20000,
+          "cost": 6000
+        }
+      ]
+    },
+    {
+      "code": "VISORES-GENERICO-UNIVERSAL",
+      "category": "visores",
+      "brand": "GENERICO",
+      "model": "Universal",
+      "type": "Transparente",
+      "description": "GENERICO Universal Transparente",
+      "basePrice": 25000,
+      "colors": [
+        "Único"
+      ],
+      "sizes": [
+        "Única"
+      ],
+      "variants": [
+        {
+          "sku": "visor33",
+          "color": "Único",
+          "size": "Única",
+          "stock": 3,
+          "price": 25000,
+          "cost": 6000
+        },
+        {
+          "sku": "visor34",
+          "color": "Único",
+          "size": "Única",
+          "stock": 1,
+          "price": 25000,
+          "cost": 6000
+        }
+      ]
+    },
+    {
+      "code": "ACCESORIOS-GENERICO-UNIVERSAL",
+      "category": "accesorios",
+      "brand": "GENERICO",
+      "model": "Universal",
+      "type": "Anticalor",
+      "description": "GENERICO Universal Anticalor",
+      "basePrice": 20000,
+      "colors": [
+        "Negro"
+      ],
+      "sizes": [
+        "XXXL",
+        "XL"
+      ],
+      "variants": [
+        {
+          "sku": "maj02",
+          "color": "Negro",
+          "size": "XXXL",
+          "stock": 1,
+          "price": 20000,
+          "cost": 10000
+        },
+        {
+          "sku": "acce37",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 1,
+          "price": 20000,
+          "cost": 10000
+        }
+      ]
+    },
+    {
+      "code": "CHAQUETAS-DORSA-J1",
+      "category": "chaquetas",
+      "brand": "DORSA",
+      "model": "J1",
+      "type": "Protección",
+      "gender": "Hombre",
+      "description": "DORSA J1 Protección",
+      "basePrice": 150000,
+      "colors": [
+        "Negro"
+      ],
+      "sizes": [
+        "XXL"
+      ],
+      "variants": [
+        {
+          "sku": "jas01",
+          "color": "Negro",
+          "size": "XXL",
+          "stock": 1,
+          "price": 150000,
+          "cost": 100000
+        }
+      ],
+      "imagesByColor": {
+        "Negro": [
+          "/__l5e/assets-v1/4a424e84-495d-4b19-afa1-de17b3e6f292/chaquetas_proteccion_hombre_negro_adelante.jpeg",
+          "/__l5e/assets-v1/7ce6ea39-f267-451f-93cb-d73ca6fa5e73/chaquetas_proteccion_hombre_negro_atras.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CHAQUETAS-JASS-CORTAVIENTO",
+      "category": "chaquetas",
+      "brand": "JASS",
+      "model": "—",
+      "type": "Cortaviento",
+      "gender": "Hombre",
+      "description": "JASS Cortaviento",
+      "basePrice": 70000,
+      "colors": [
+        "Negra",
+        "gris",
+        "Gris"
+      ],
+      "sizes": [
+        "XL",
+        "XXL",
+        "L"
+      ],
+      "variants": [
+        {
+          "sku": "jas07",
+          "color": "Negra",
+          "size": "XL",
+          "stock": 3,
+          "price": 70000,
+          "cost": 40000
+        },
+        {
+          "sku": "jas10",
+          "color": "gris",
+          "size": "XL",
+          "stock": 2,
+          "price": 70000,
+          "cost": 40000
+        },
+        {
+          "sku": "jas11",
+          "color": "gris",
+          "size": "XXL",
+          "stock": 2,
+          "price": 70000,
+          "cost": 40000
+        },
+        {
+          "sku": "jas13",
+          "color": "gris",
+          "size": "L",
+          "stock": 2,
+          "price": 70000,
+          "cost": 40000
+        },
+        {
+          "sku": "jas14",
+          "color": "Negra",
+          "size": "XXL",
+          "stock": 2,
+          "price": 70000,
+          "cost": 40000
+        }
+      ],
+      "imagesByColor": {
+        "Negra": [
+          "/__l5e/assets-v1/827d7b51-f8f7-45cd-9e8b-c95f8cd2f334/chaquetas_cortaviento_hombre_negra_adelante.jpeg",
+          "/__l5e/assets-v1/56c28efa-0378-4028-9504-cdf0a7e806ee/chaquetas_cortaviento_hombre_negra_atras.jpeg"
+        ],
+        "Gris": [
+          "/__l5e/assets-v1/7a23a024-1c7d-4a16-ae07-ee892267f44b/chaquetas_cortaviento_hombre_gris_adelante.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CHAQUETAS-JASS-REFLECTIVA",
+      "category": "chaquetas",
+      "brand": "JASS",
+      "model": "—",
+      "type": "Reflectiva",
+      "gender": "Hombre",
+      "description": "JASS Reflectiva",
+      "basePrice": 65000,
+      "colors": [
+        "Gris",
+        "Negra",
+        "Negra con Gris"
+      ],
+      "sizes": [
+        "XL",
+        "XXL"
+      ],
+      "variants": [
+        {
+          "sku": "jas18",
+          "color": "Gris",
+          "size": "XL",
+          "stock": 2,
+          "price": 65000,
+          "cost": 35000
+        },
+        {
+          "sku": "jas19",
+          "color": "Gris",
+          "size": "XXL",
+          "stock": 1,
+          "price": 65000,
+          "cost": 38000
+        }
+      ],
+      "imagesByColor": {
+        "Gris": [
+          "/__l5e/assets-v1/181354f7-c410-49de-9351-04beea490faa/chaquetas_reflectiva_hombre_gris_adelante.jpeg"
+        ],
+        "Negra": [
+          "/__l5e/assets-v1/21408917-0059-476c-a557-57b7043e40d4/chaquetas_reflectiva_hombre_negra_adelante.jpeg",
+          "/__l5e/assets-v1/8f59edb0-b58c-4d31-8c1f-2a59089def0a/chaquetas_reflectiva_hombre_negra_atras.jpeg"
+        ],
+        "Negra con Gris": [
+          "/__l5e/assets-v1/b88970a1-f665-4f8a-94ae-9d8875e78fd6/chaquetas_reflectiva_hombre_negra_con_gris_delante.jpeg",
+          "/__l5e/assets-v1/5b1c1fdb-266e-4449-90a7-cade37b3932d/chaquetas_reflectiva_hombre_negra_con_gris_atras.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CHAQUETAS-JASS-CORTAVIENTO-H",
+      "category": "chaquetas",
+      "brand": "JASS",
+      "model": "—",
+      "type": "Cortaviento",
+      "gender": "Hombre",
+      "description": "JASS Cortaviento H",
+      "basePrice": 75000,
+      "colors": [
+        "Negra con Gris"
+      ],
+      "sizes": [
+        "L",
+        "M",
+        "XXL"
+      ],
+      "variants": [
+        {
+          "sku": "jas20",
+          "color": "Negra con Gris",
+          "size": "L",
+          "stock": 1,
+          "price": 75000,
+          "cost": 35000
+        },
+        {
+          "sku": "jas21",
+          "color": "Negra con Gris",
+          "size": "M",
+          "stock": 1,
+          "price": 75000,
+          "cost": 35000
+        },
+        {
+          "sku": "jas22",
+          "color": "Negra con Gris",
+          "size": "XXL",
+          "stock": 2,
+          "price": 75000,
+          "cost": 35000
+        }
+      ],
+      "imagesByColor": {
+        "Negra con Gris": [
+          "/__l5e/assets-v1/caa1d5cc-9bbf-4533-b55c-287063eece99/chaquetas_cortaviento_hombre_negra_con_gris_delante.jpeg",
+          "/__l5e/assets-v1/1e34de37-1dea-4b1c-ab7d-51971d6ff903/chaquetas_cortaviento_hombre_negra_con_gris_atras.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CHAQUETAS-JASS-LARGA",
+      "category": "chaquetas",
+      "brand": "JASS",
+      "model": "Larga",
+      "type": "Cortaviento",
+      "gender": "Mujer",
+      "description": "JASS Larga Cortaviento",
+      "basePrice": 70000,
+      "colors": [
+        "Negra",
+        "Azul",
+        "gris",
+        "Negro con Gris",
+        "Gris con Morado",
+        "Gris con Rosado"
+      ],
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "variants": [
+        {
+          "sku": "jas05",
+          "color": "Negra",
+          "size": "M",
+          "stock": 3,
+          "price": 70000,
+          "cost": 40000
+        },
+        {
+          "sku": "jas06",
+          "color": "Negra",
+          "size": "L",
+          "stock": 3,
+          "price": 70000,
+          "cost": 40000
+        },
+        {
+          "sku": "jas08",
+          "color": "Azul",
+          "size": "M",
+          "stock": 2,
+          "price": 70000,
+          "cost": 40000
+        },
+        {
+          "sku": "jas09",
+          "color": "gris",
+          "size": "M",
+          "stock": 2,
+          "price": 70000,
+          "cost": 40000
+        },
+        {
+          "sku": "jas12",
+          "color": "gris",
+          "size": "L",
+          "stock": 2,
+          "price": 70000,
+          "cost": 40000
+        }
+      ],
+      "imagesByColor": {
+        "Negro con Gris": [
+          "/__l5e/assets-v1/ee42b018-99f2-4e36-94a0-4c17c35cf9a7/chaquetas_cortaviento_mujer_negro_con_gris_adelante.jpeg",
+          "/__l5e/assets-v1/cec33eee-d669-438d-8e74-f7936d7884a8/chaquetas_cortaviento_mujer_negro_con_gris_atras.jpeg"
+        ],
+        "Azul": [
+          "/__l5e/assets-v1/75c77bd0-bd21-4e06-8114-3a0c31800e1d/chaquetas_cortaviento_mujer_azul_adelante.jpeg",
+          "/__l5e/assets-v1/9b3d36b5-e77a-454d-bc16-e7792cc0f7e5/chaquetas_cortaviento_mujer_azul_atras.jpeg"
+        ],
+        "Gris con Morado": [
+          "/__l5e/assets-v1/31a9ef9d-cf8f-4dab-97d9-047177e94d66/chaquetas_cortaviento_mujer_gris_con_morado_adelante.jpeg",
+          "/__l5e/assets-v1/eae01ed2-9518-4596-ab4a-12ab7296ea1c/chaquetas_cortaviento_mujer_gris_con_morado_atras.jpeg"
+        ],
+        "Gris con Rosado": [
+          "/__l5e/assets-v1/ef2cfbf0-81ab-40ef-83d4-032e366db727/chaquetas_cortaviento_mujer_gris_con_rosado_adelanrte.jpeg",
+          "/__l5e/assets-v1/a87f7162-6bc5-4815-b189-d21df1d2cad0/chaquetas_cortaviento_mujer_gris_con_rosado_atras.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CHAQUETAS-JASS-DOBLE-FAZ",
+      "category": "chaquetas",
+      "brand": "JASS",
+      "model": "Cortico Doble Faz",
+      "type": "Cortaviento",
+      "gender": "Mujer",
+      "description": "JASS Cortico Doble Faz",
+      "basePrice": 75000,
+      "colors": [
+        "Negra",
+        "Morada",
+        "Azul claro"
+      ],
+      "sizes": [
+        "S",
+        "L",
+        "XL",
+        "M"
+      ],
+      "variants": [
+        {
+          "sku": "jas27",
+          "color": "Negra",
+          "size": "S",
+          "stock": 2,
+          "price": 75000,
+          "cost": 50000
+        },
+        {
+          "sku": "jas28",
+          "color": "Negra",
+          "size": "L",
+          "stock": 2,
+          "price": 75000,
+          "cost": 50000
+        },
+        {
+          "sku": "jas29",
+          "color": "Negra",
+          "size": "XL",
+          "stock": 2,
+          "price": 75000,
+          "cost": 50000
+        },
+        {
+          "sku": "jas30",
+          "color": "Negra",
+          "size": "M",
+          "stock": 1,
+          "price": 75000,
+          "cost": 50000
+        },
+        {
+          "sku": "jas31",
+          "color": "Negra",
+          "size": "S",
+          "stock": 1,
+          "price": 75000,
+          "cost": 50000
+        },
+        {
+          "sku": "jas32",
+          "color": "Morada",
+          "size": "M",
+          "stock": 3,
+          "price": 75000,
+          "cost": 50000
+        },
+        {
+          "sku": "jas33",
+          "color": "Morada",
+          "size": "S",
+          "stock": 3,
+          "price": 75000,
+          "cost": 50000
+        },
+        {
+          "sku": "jas34",
+          "color": "Morada",
+          "size": "L",
+          "stock": 3,
+          "price": 75000,
+          "cost": 50000
+        },
+        {
+          "sku": "jas35",
+          "color": "Morada",
+          "size": "XL",
+          "stock": 2,
+          "price": 75000,
+          "cost": 50000
+        },
+        {
+          "sku": "mat01",
+          "color": "Azul claro",
+          "size": "M",
+          "stock": 1,
+          "price": 75000,
+          "cost": 50000
+        }
+      ],
+      "imagesByColor": {
+        "Negra": [
+          "/__l5e/assets-v1/3531673e-3ab5-4df9-b477-bea97cb19821/chaquetas_doble_faz_mujer_negra_adelante.jpeg",
+          "/__l5e/assets-v1/9f98c0d6-f4e0-4677-9042-0daac26b87a5/chaquetas_doble_faz_mujer_negra_atras.jpeg"
+        ],
+        "Morada": [
+          "/__l5e/assets-v1/d6c653fc-a2f3-4384-a3d2-9501721dc612/chaquetas_doble_faz_mujer_morada_con_gris_adelante.jpeg",
+          "/__l5e/assets-v1/a2063e76-68c1-4ace-9dee-97c147ef9381/chaquetas_doble_faz_mujer_morada_con_gris_atras.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CHAQUETAS-DORSA-MUJER",
+      "category": "chaquetas",
+      "brand": "DORSA",
+      "model": "Mujer",
+      "type": "Protección",
+      "gender": "Mujer",
+      "description": "DORSA Protección Mujer",
+      "basePrice": 150000,
+      "colors": [
+        "Morada"
+      ],
+      "sizes": [],
+      "variants": [],
+      "imagesByColor": {
+        "Morada": [
+          "/__l5e/assets-v1/e4cec8aa-3906-4c85-967d-9276049ed085/chaquetas_proteccion_mujer_morada_adelante.jpeg",
+          "/__l5e/assets-v1/0f0fe2c4-b34b-47d3-90de-d9d7bdec0de9/chaquetas_proteccion_mujer_morada_atras.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "CHAQUETAS-JASS-REFLECTIVA-MUJER",
+      "category": "chaquetas",
+      "brand": "JASS",
+      "model": "Mujer",
+      "type": "Reflectiva",
+      "gender": "Mujer",
+      "description": "JASS Reflectiva Mujer",
+      "basePrice": 65000,
+      "colors": [
+        "Gris",
+        "Azul",
+        "Gris con Morado",
+        "Gris con Rosado",
+        "Negro con Gris"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "variants": [
+        {
+          "sku": "jas15",
+          "color": "Gris",
+          "size": "S",
+          "stock": 2,
+          "price": 65000,
+          "cost": 35000
+        },
+        {
+          "sku": "jas16",
+          "color": "Gris",
+          "size": "M",
+          "stock": 3,
+          "price": 65000,
+          "cost": 35000
+        },
+        {
+          "sku": "jas17",
+          "color": "Gris",
+          "size": "L",
+          "stock": 2,
+          "price": 65000,
+          "cost": 35000
+        }
+      ],
+      "imagesByColor": {
+        "Azul": [
+          "/__l5e/assets-v1/a13e6bb7-8f74-4840-8057-81c4b5e0898d/chaquetas_reflectiva_mujer_azul_adelante.jpeg",
+          "/__l5e/assets-v1/ce46209a-547c-425e-befd-853dcbf806af/chaquetas_reflectiva_mujer_azul_atras.jpeg"
+        ],
+        "Gris con Morado": [
+          "/__l5e/assets-v1/654e64fa-e9a5-4c12-a4e2-f8a04b8c4038/chaquetas_reflectiva_mujer_gris_con_morado_adelante.jpeg",
+          "/__l5e/assets-v1/db454673-97e6-48b8-9532-f468c7b298dc/chaquetas_reflectiva_mujer_gris_con_morado_atras.jpeg"
+        ],
+        "Gris con Rosado": [
+          "/__l5e/assets-v1/4bde0276-24d2-4931-8508-b585d889f034/chaquetas_reflectiva_mujer_gris_con_rosado_adelanrte.jpeg",
+          "/__l5e/assets-v1/cead2931-cc0c-438c-87b3-e7b111986200/chaquetas_reflectiva_mujer_gris_con_rosado_atras.jpeg"
+        ],
+        "Negro con Gris": [
+          "/__l5e/assets-v1/1cc778ab-d2da-4735-9ab7-cfa5dbc0cade/chaquetas_reflectiva_mujer_negro_con_gris_adelante.jpeg",
+          "/__l5e/assets-v1/43c86f6d-3b0b-4b51-814c-b1523f75d00e/chaquetas_reflectiva_mujer_negro_con_gris_atras.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "IMPERMEABLES-YACG-SUDADERA",
+      "category": "impermeables",
+      "brand": "YACG",
+      "model": "Impermeable Sudadera",
+      "type": "Sudadera",
+      "description": "Impermeable YACG Sudadera — set completo (chaqueta y pantalón).",
+      "basePrice": 150000,
+      "colors": [
+        "Negro",
+        "Negro con Morado",
+        "Negro con Rosado"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "variants": [
+        {
+          "sku": "impo2",
+          "color": "Negro",
+          "size": "S",
+          "stock": 3,
+          "price": 150000,
+          "cost": 0
+        },
+        {
+          "sku": "impo3",
+          "color": "Negro",
+          "size": "M",
+          "stock": 3,
+          "price": 150000,
+          "cost": 0
+        },
+        {
+          "sku": "impo4",
+          "color": "Negro",
+          "size": "L",
+          "stock": 3,
+          "price": 150000,
+          "cost": 0
+        },
+        {
+          "sku": "impo5",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 3,
+          "price": 150000,
+          "cost": 0
+        },
+        {
+          "sku": "impo6",
+          "color": "Negro",
+          "size": "XXL",
+          "stock": 3,
+          "price": 150000,
+          "cost": 0
+        },
+        {
+          "sku": "impo7",
+          "color": "Negro con Morado",
+          "size": "S",
+          "stock": 0,
+          "price": 150000,
+          "cost": 0
+        },
+        {
+          "sku": "impo8",
+          "color": "Negro con Morado",
+          "size": "L",
+          "stock": 3,
+          "price": 150000,
+          "cost": 0
+        },
+        {
+          "sku": "impo9",
+          "color": "Negro con Morado",
+          "size": "M",
+          "stock": 3,
+          "price": 150000,
+          "cost": 0
+        },
+        {
+          "sku": "impo10",
+          "color": "Negro con Morado",
+          "size": "XL",
+          "stock": 3,
+          "price": 150000,
+          "cost": 0
+        },
+        {
+          "sku": "impo11",
+          "color": "Negro con Morado",
+          "size": "XXL",
+          "stock": 3,
+          "price": 150000,
+          "cost": 0
+        },
+        {
+          "sku": "impo13",
+          "color": "Negro con Rosado",
+          "size": "S",
+          "stock": 3,
+          "price": 150000,
+          "cost": 0
+        },
+        {
+          "sku": "impo14",
+          "color": "Negro con Rosado",
+          "size": "M",
+          "stock": 3,
+          "price": 150000,
+          "cost": 0
+        },
+        {
+          "sku": "impo15",
+          "color": "Negro con Rosado",
+          "size": "L",
+          "stock": 3,
+          "price": 150000,
+          "cost": 0
+        },
+        {
+          "sku": "impo16",
+          "color": "Negro con Rosado",
+          "size": "XL",
+          "stock": 3,
+          "price": 150000,
+          "cost": 0
+        },
+        {
+          "sku": "impo17",
+          "color": "Negro con Rosado",
+          "size": "XXL",
+          "stock": 3,
+          "price": 150000,
+          "cost": 0
+        }
+      ],
+      "imagesByColor": {
+        "Negro": [
+          "/images/Impermeables-YACG/Sudadera/Negro/completo.jpeg"
+        ],
+        "Negro con Morado": [
+          "/images/Impermeables-YACG/Sudadera/Negro con Morado/completo.jpeg"
+        ],
+        "Negro con Rosado": [
+          "/images/Impermeables-YACG/Sudadera/Negro con Rosado/completo.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "IMPERMEABLES-YACG-SILICONADO",
+      "category": "impermeables",
+      "brand": "YACG",
+      "model": "Impermeable Siliconado",
+      "type": "Siliconado",
+      "description": "Impermeable YACG Siliconado — set completo (chaqueta y pantalón).",
+      "basePrice": 70000,
+      "colors": [
+        "Negro"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "variants": [
+        {
+          "sku": "impo18",
+          "color": "Negro",
+          "size": "M",
+          "stock": 6,
+          "price": 70000,
+          "cost": 0
+        },
+        {
+          "sku": "impo19",
+          "color": "Negro",
+          "size": "S",
+          "stock": 10,
+          "price": 70000,
+          "cost": 0
+        },
+        {
+          "sku": "impo20",
+          "color": "Negro",
+          "size": "L",
+          "stock": 5,
+          "price": 70000,
+          "cost": 0
+        },
+        {
+          "sku": "impo21",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 13,
+          "price": 70000,
+          "cost": 0
+        },
+        {
+          "sku": "impo22",
+          "color": "Negro",
+          "size": "XXL",
+          "stock": 3,
+          "price": 70000,
+          "cost": 0
+        }
+      ],
+      "imagesByColor": {
+        "Negro": [
+          "/images/Impermeables-YACG/Siliconado/Negro/completo.jpeg",
+          "/images/Impermeables-YACG/Siliconado/Negro/chaqueta_frontal.jpeg",
+          "/images/Impermeables-YACG/Siliconado/Negro/chaqueta_trasaera.jpeg",
+          "/images/Impermeables-YACG/Siliconado/Negro/pantalon.jpeg"
+        ]
+      }
+    },
+    {
+      "code": "IMPERMEABLES-YACG-PVC",
+      "category": "impermeables",
+      "brand": "YACG",
+      "model": "Impermeable PVC",
+      "type": "PVC",
+      "description": "Impermeable YACG PVC — set completo (chaqueta y pantalón).",
+      "basePrice": 75000,
+      "colors": [
+        "Negro",
+        "Negro con Rosado"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "variants": [
+        {
+          "sku": "impo23",
+          "color": "Negro",
+          "size": "M",
+          "stock": 1,
+          "price": 75000,
+          "cost": 0
+        },
+        {
+          "sku": "impo24",
+          "color": "Negro",
+          "size": "L",
+          "stock": 0,
+          "price": 75000,
+          "cost": 0
+        },
+        {
+          "sku": "impo25",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 1,
+          "price": 75000,
+          "cost": 0
+        },
+        {
+          "sku": "impo26",
+          "color": "Negro",
+          "size": "XXL",
+          "stock": 1,
+          "price": 75000,
+          "cost": 0
+        },
+        {
+          "sku": "impo27",
+          "color": "Negro con Rosado",
+          "size": "S",
+          "stock": 1,
+          "price": 75000,
+          "cost": 0
+        },
+        {
+          "sku": "impo28",
+          "color": "Negro con Rosado",
+          "size": "M",
+          "stock": 1,
+          "price": 75000,
+          "cost": 0
+        },
+        {
+          "sku": "impo29",
+          "color": "Negro con Rosado",
+          "size": "L",
+          "stock": 1,
+          "price": 75000,
+          "cost": 0
+        },
+        {
+          "sku": "impo30",
+          "color": "Negro con Rosado",
+          "size": "XL",
+          "stock": 1,
+          "price": 75000,
+          "cost": 0
+        },
+        {
+          "sku": "impo31",
+          "color": "Negro con Rosado",
+          "size": "XXL",
+          "stock": 1,
+          "price": 75000,
+          "cost": 0
+        }
+      ],
+      "imagesByColor": {
+        "Negro": [
+          "/images/Impermeables-YACG/PVC/Negro/completo.jpeg",
+          "/images/Impermeables-YACG/PVC/Negro/chaqueta_frontal.jpeg",
+          "/images/Impermeables-YACG/PVC/Negro/chaqueta_trasaera.jpeg",
+          "/images/Impermeables-YACG/PVC/Negro/pantalon.jpeg"
+        ],
+        "Negro con Rosado": [
+          "/images/Impermeables-YACG/PVC/Negro con Rosado/completo.jpeg",
+          "/images/Impermeables-YACG/PVC/Negro con Rosado/chaqueta_adelante.jpeg",
+          "/images/Impermeables-YACG/PVC/Negro con Rosado/chaqueta_atras.jpeg",
+          "/images/Impermeables-YACG/PVC/Negro con Rosado/pantalon.jpeg"
+        ]
+      }
+    }
+  ]
+}
